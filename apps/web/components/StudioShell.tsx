@@ -174,6 +174,16 @@ export function StudioShell() {
           </div>
 
           <div className="flex items-center gap-1.5 sm:gap-2">
+            <a
+              href="https://youtu.be/cTTFIbyWdzk"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-testid="watch-demo-link"
+              className="apple-pill hidden md:inline-flex items-center h-9 px-3 rounded-full text-[13.5px] leading-[20px] font-[500] text-[#0b57d0] hover:bg-[#f2f0f0]"
+            >
+              Demo film
+            </a>
+
             <button
               type="button"
               data-testid="open-community-btn"
@@ -287,7 +297,16 @@ export function StudioShell() {
 
         {/* DESIGN-gemini.md legal-footer */}
         <footer className="text-center pt-4 text-[12.5px] leading-[19px] text-[#444746]">
-          Built for students · Verified deterministic math · Zero tracking cookies
+          Built for students · Verified deterministic math · Zero tracking cookies ·{" "}
+          <a
+            href="https://youtu.be/cTTFIbyWdzk"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-testid="footer-demo-link"
+            className="text-[#0b57d0] hover:underline font-[500]"
+          >
+            Watch 2:47 demo
+          </a>
         </footer>
       </div>
 

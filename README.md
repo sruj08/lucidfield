@@ -17,6 +17,7 @@
 
 <p>
   <a href="https://lucidfield.duckdns.org"><img src="https://img.shields.io/badge/LAUNCH_LIVE_STUDIO-lucidfield.duckdns.org-0B57D0?style=for-the-badge&logo=vercel&logoColor=white" alt="Launch Live Production Studio" /></a>
+  <a href="https://youtu.be/cTTFIbyWdzk"><img src="https://img.shields.io/badge/WATCH_2%3A47_DEMO_FILM-YouTube-0A0D13?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch 2:47 Launch and Live Product Film" /></a>
   <a href="https://github.com/sruj08/lucidfield/actions/workflows/ci.yml"><img src="https://github.com/sruj08/lucidfield/actions/workflows/ci.yml/badge.svg" alt="CI Build and Verification Status" /></a>
   <a href="https://lucidfield.duckdns.org/api/health"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Flucidfield.duckdns.org%2Fapi%2Fhealth&query=%24.verifierSelfCheck&label=Live%20Verifier&color=0F766E&style=flat-square" alt="Live Production Verifier Status" /></a>
   <a href="https://lucidfield.duckdns.org/api/health"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Flucidfield.duckdns.org%2Fapi%2Fhealth&query=%24.maxResidual&label=Live%20Residual&color=0B57D0&style=flat-square" alt="Live Production Verifier Residual" /></a>
@@ -154,15 +155,15 @@ Every screenshot below is a **live `1440×900` production capture** directly fro
 ## Launch Film & Interactive Demo
 
 <div align="center">
-  <a href="https://lucidfield.duckdns.org">
+  <a href="https://youtu.be/cTTFIbyWdzk">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./docs/thumbnails/lucidfield-thumb-dark.png" />
       <source media="(prefers-color-scheme: light)" srcset="./docs/thumbnails/lucidfield-thumb-light.png" />
-      <img src="./docs/thumbnails/lucidfield-thumb-light.png" alt="LucidField — Step inside. Touch the math." width="82%" />
+      <img src="./docs/thumbnails/lucidfield-thumb-light.png" alt="LucidField — Step inside. Touch the math. Watch the 2:47 launch film on YouTube" width="82%" />
     </picture>
   </a>
   <br/>
-  <sub><strong>2:47 1080p Launch &amp; Live Product Film:</strong> Built in Remotion 4 using real Chromium &amp; Mozilla Firefox WebGL2 captures, Gemini TTS narration, Whisper word-sync, and <code>-14.0 LUFS</code> EBU R128 mastering. See <a href="./video/README.md"><code>video/README.md</code></a> · <a href="./video/captions/lucidfield-launch.srt"><code>.srt</code></a> · <a href="./video/captions/lucidfield-launch.vtt"><code>.vtt</code></a>.</sub>
+  <sub><strong><a href="https://youtu.be/cTTFIbyWdzk">Watch the 2:47 1080p Launch &amp; Live Product Film on YouTube</a>:</strong> Built in Remotion 4 using real Chromium &amp; Mozilla Firefox WebGL2 captures, Gemini TTS narration, Whisper word-sync, and <code>-14.0 LUFS</code> EBU R128 mastering. See <a href="./video/README.md"><code>video/README.md</code></a> · <a href="./video/captions/lucidfield-launch.srt"><code>.srt</code></a> · <a href="./video/captions/lucidfield-launch.vtt"><code>.vtt</code></a>.</sub>
 </div>
 
 ---
@@ -361,7 +362,7 @@ lucidfield/
 ├── docs/
 │   ├── screenshots/            # 9 verified 1440x900 live production screenshots
 │   └── thumbnails/             # Light/dark launch film & OpenGraph thumbnails (1920x1080)
-├── video/                      # Remotion 4 1080p launch film, Whisper timings, SRT/VTT captions & research
+├── video/                      # Remotion 4 1080p launch film, Whisper timings & SRT/VTT captions
 ├── ARCHITECTURE.md             # Deep architectural blueprint & dataflow
 ├── CONTRIBUTING.md             # Contributor workflow, monorepo invariants & kernel addition guide
 ├── PHYSICS_ENGINE.md           # Full numerical solvers, equations, PBR & spring physics reference
@@ -393,5 +394,5 @@ Contributions are welcome — whether adding a canonical STEM preset, extending 
 
 - **Core Stack:** Next.js 15 · React 19 · TypeScript 5.7 · Tailwind CSS v4 · HeroUI v3 · Heroicons · Vanilla Three.js (WebGL2) · KaTeX · WebAudio API · Zod · Zustand · Vitest · Playwright (`@axe-core/playwright`).
 - **Live Cloud Integrations (All Optional, Graceful `< 35ms` Local Fallback):** **Adaption Labs** (`POST /api/compile` &amp; `POST /api/coach`) · **Anakin** (`POST /api/ingest` university syllabus scraping) · **Momen** (Guest GraphQL Community 3D Labs gallery).
-- **Discovery & Docs:** [`https://lucidfield.duckdns.org`](https://lucidfield.duckdns.org) · [`https://lucidfield.vercel.app`](https://lucidfield.vercel.app) · [`https://sruj08.github.io/lucidfield/`](https://sruj08.github.io/lucidfield/) · [`/llms.txt`](https://lucidfield.duckdns.org/llms.txt) · [`/llms-full.txt`](https://lucidfield.duckdns.org/llms-full.txt) · [`ARCHITECTURE.md`](./ARCHITECTURE.md) · [`PHYSICS_ENGINE.md`](./PHYSICS_ENGINE.md) · [`CONTRIBUTING.md`](./CONTRIBUTING.md) · [`SECURITY.md`](./SECURITY.md) · [`video/README.md`](./video/README.md)
+- **Discovery & Docs:** [`https://lucidfield.duckdns.org`](https://lucidfield.duckdns.org) · [`https://youtu.be/cTTFIbyWdzk`](https://youtu.be/cTTFIbyWdzk) · [`https://lucidfield.vercel.app`](https://lucidfield.vercel.app) · [`https://sruj08.github.io/lucidfield/`](https://sruj08.github.io/lucidfield/) · [`/llms.txt`](https://lucidfield.duckdns.org/llms.txt) · [`/llms-full.txt`](https://lucidfield.duckdns.org/llms-full.txt) · [`ARCHITECTURE.md`](./ARCHITECTURE.md) · [`PHYSICS_ENGINE.md`](./PHYSICS_ENGINE.md) · [`CONTRIBUTING.md`](./CONTRIBUTING.md) · [`SECURITY.md`](./SECURITY.md) · [`video/README.md`](./video/README.md)
 - **Built for Ryze Hacks 2026** by [@sruj08](https://github.com/sruj08) · [@harshadd-ops](https://github.com/harshadd-ops) · [@mridulbansal4](https://github.com/mridulbansal4)

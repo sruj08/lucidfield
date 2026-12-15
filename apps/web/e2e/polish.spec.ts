@@ -31,6 +31,11 @@ test.describe("Web Assets, Embodied Hand Hints & Mobile/Scroll Overflow Audit", 
       .textContent();
     expect(ldJson).toContain("EducationalApplication");
     expect(ldJson).toContain("LucidField");
+    expect(ldJson).toContain("https://youtu.be/cTTFIbyWdzk");
+    await expect(page.getByTestId("footer-demo-link")).toHaveAttribute(
+      "href",
+      "https://youtu.be/cTTFIbyWdzk"
+    );
   });
 
   test("has 0px horizontal overflow across 320px, 375px, and 390px mobile viewports", async ({

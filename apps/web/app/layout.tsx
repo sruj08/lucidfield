@@ -86,6 +86,16 @@ const STRUCTURED_DATA = {
     "Neuro-symbolic 3D scientific concept compiler and calm multisensory studio for Calculus III, Linear Algebra, Electromagnetism, Waves & Signals, and Organic Chemistry, verified post-hoc by deterministic mathematical invariants.",
   softwareVersion: "0.1.0",
   codeRepository: "https://github.com/sruj08/lucidfield",
+  subjectOf: {
+    "@type": "VideoObject",
+    name: "LucidField — 2:47 Launch & Live Product Demo Film",
+    description:
+      "Walkthrough of LucidField compiling equations, whiteboard photos, and MIT/OpenStax course URLs into post-hoc verified 60 FPS WebGL2 3D instruments with Living KaTeX and stereo WebAudio sonification.",
+    duration: "PT2M47S",
+    contentUrl: "https://youtu.be/cTTFIbyWdzk",
+    embedUrl: "https://youtu.be/cTTFIbyWdzk",
+    thumbnailUrl: `${APP_URL}/og-image.png`,
+  },
   featureList: [
     "Zero-eval recursive-descent Pratt mathematical AST compiler",
     "Post-hoc mathematical invariant verifier with calibrated epistemic uncertainty",

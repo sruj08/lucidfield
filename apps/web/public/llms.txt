@@ -2,6 +2,7 @@
 
 > Live Production Studio: https://lucidfield.duckdns.org
 > Backup Vercel Edge URL: https://lucidfield.vercel.app
+> 2:47 Launch & Live Product Film: https://youtu.be/cTTFIbyWdzk
 > Source Repository: https://github.com/sruj08/lucidfield
 > Built for: Ryze Hacks 2026 (Undergraduate Division · Best AI in Education · Best Accessible Education · Best Wellbeing & Productivity · Best Design)
 

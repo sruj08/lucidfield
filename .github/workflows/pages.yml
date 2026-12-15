@@ -69,6 +69,7 @@ jobs:
                 <p>Neuro-symbolic 3D concept compiler, post-hoc invariant verifier, stereo WebAudio sonification, and calm 60 FPS WebGL2 studio across Chromium &amp; Mozilla Firefox.</p>
                 <div class="actions">
                   <a class="btn btn-primary" href="https://lucidfield.duckdns.org">Launch Live 3D Studio (lucidfield.duckdns.org)</a>
+                  <a class="btn btn-secondary" href="https://youtu.be/cTTFIbyWdzk">Watch 2:47 Demo Film</a>
                   <a class="btn btn-secondary" href="https://lucidfield.vercel.app">Vercel Edge Deployment (lucidfield.vercel.app)</a>
                   <a class="btn btn-secondary" href="./design-specimen.html">Design Token Specimen</a>
                   <a class="btn btn-secondary" href="https://github.com/sruj08/lucidfield">GitHub Repository</a>

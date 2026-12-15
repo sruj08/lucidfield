@@ -1,6 +1,7 @@
 # LucidField — Full Technical & Hackathon Context (`llms-full.txt`)
 
 - **Product Name:** LucidField (`https://lucidfield.duckdns.org` · `https://lucidfield.vercel.app`)
+- **2:47 Launch & Live Product Film:** `https://youtu.be/cTTFIbyWdzk`
 - **Repository:** `https://github.com/sruj08/lucidfield`
 - **GitHub Pages Portal:** `https://sruj08.github.io/lucidfield/`
 - **Event:** Ryze Hacks 2026 (Undergraduate Division)
