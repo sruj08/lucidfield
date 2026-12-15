@@ -127,6 +127,39 @@ export class LucidFieldThreeEngine {
 
   private initRenderer(width: number, height: number): void {
     try {
+      // Probe WebGL context cleanly before constructing THREE.WebGLRenderer so environments
+      // with disabled/missing GPU never emit noisy Three.js console.error diagnostics.
+      const probeCanvas = document.createElement("canvas");
+      const hasWebGL = Boolean(
+        probeCanvas.getContext("webgl2", { failIfMajorPerformanceCaveat: false }) ||
+          probeCanvas.getContext("webgl", { failIfMajorPerformanceCaveat: false })
+      );
+
+      if (!hasWebGL) {
+        const fallbackCanvas = document.createElement("canvas");
+        fallbackCanvas.width = width;
+        fallbackCanvas.height = height;
+        fallbackCanvas.style.width = "100%";
+        fallbackCanvas.style.height = "100%";
+        fallbackCanvas.style.display = "block";
+        fallbackCanvas.style.touchAction = "none";
+        fallbackCanvas.setAttribute("data-testid", "lucidfield-webgl-canvas");
+        fallbackCanvas.setAttribute("data-render-mode", "canvas2d");
+        const ctx = fallbackCanvas.getContext("2d");
+        if (ctx) {
+          ctx.fillStyle = "#ffffff";
+          ctx.fillRect(0, 0, width, height);
+          ctx.strokeStyle = "#cbd5e1";
+          ctx.beginPath();
+          ctx.ellipse(width / 2, height * 0.62, width * 0.28, height * 0.14, 0, 0, Math.PI * 2);
+          ctx.stroke();
+        }
+        this.container.innerHTML = "";
+        this.container.appendChild(fallbackCanvas);
+        this.renderer = null;
+        return;
+      }
+
       const renderer = new THREE.WebGLRenderer({
         antialias: true,
         alpha: false,

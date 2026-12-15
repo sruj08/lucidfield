@@ -153,12 +153,12 @@ export function PromptPill({
         <Button
           type="submit"
           isDisabled={isCompiling}
-          aria-label="Compile 3D concept"
           data-testid="prompt-submit-btn"
           className="apple-pill rounded-full h-10 px-4 bg-[#9dd2ff] hover:bg-[#8ec9fc] text-[#000000] text-[14px] leading-[20px] font-[520] shrink-0"
         >
           <span className="inline-grid">
             <span
+              aria-hidden={isCompiling}
               className={
                 isCompiling
                   ? "invisible col-start-1 row-start-1 inline-flex items-center gap-1.5"
@@ -169,6 +169,7 @@ export function PromptPill({
               <ArrowRightIcon className="w-4 h-4" aria-hidden="true" />
             </span>
             <span
+              aria-hidden={!isCompiling}
               className={
                 isCompiling ? "col-start-1 row-start-1" : "invisible col-start-1 row-start-1"
               }
