@@ -1,0 +1,57 @@
+[
+  {
+    "id": "hook",
+    "spoken": "It's eleven forty-seven P.M. before a calculus midterm. Across one hundred ten thousand university records, a single weed-out grade below C cuts STEM graduation odds from forty-eight percent down to thirty-three.",
+    "expect": "It's 11 47 PM before a calculus midterm Across 110 thousand university records a single weed out grade below C cuts STEM graduation odds from 48 percent down to 33"
+  },
+  {
+    "id": "fail_llm",
+    "spoken": "Sixty-seven percent of students memorize flat symbols without intuition. And raw A.I. three-D code generation fails over seventy-two percent of the time—broken geometry, runtime crashes, and hallucinated physics.",
+    "expect": "67 percent of students memorize flat symbols without intuition And raw AI 3D code generation fails over 72 percent of the time broken geometry runtime crashes and hallucinated physics"
+  },
+  {
+    "id": "brand_reveal",
+    "spoken": "Meet LucidField. Not another A.I. study chatbot—a neuro-symbolic studio that compiles any STEM concept into verified, touchable three-D in under one point two seconds.",
+    "expect": "Meet LucidField Not another AI study chatbot a neuro symbolic studio that compiles any STEM concept into verified touchable 3D in under 1.2 seconds"
+  },
+  {
+    "id": "calm_ingest",
+    "spoken": "Built for Ryze Hacks twenty twenty-six, LucidField starts calm—zero streaks, zero guilt. Paste any equation, slide, or live M.I.T. OpenCourseWare link, and Anakin extracts the lecture math instantly.",
+    "expect": "Built for Ryze Hacks 2026 LucidField starts calm zero streaks zero guilt Paste any equation slide or live MIT OpenCourseWare link and Anakin extracts the lecture math instantly"
+  },
+  {
+    "id": "verifier",
+    "spoken": "Adaption Labs compiles a typed mathematical scene—never raw eval JavaScript. Our post-hoc verifier checks gradients, eigenvalues, and chirality to under one part in a million, with calibrated epistemic confidence.",
+    "expect": "Adaption Labs compiles a typed mathematical scene never raw eval JavaScript Our post hoc verifier checks gradients eigenvalues and chirality to under one part in a million with calibrated epistemic confidence"
+  },
+  {
+    "id": "living_math",
+    "spoken": "Every symbol in the equation is bound live to space. Hover a term to isolate it in three-D, or drag a vector directly and watch the calculus respond at sixty frames per second—guided by a fifty-five-word Socratic next step.",
+    "expect": "Every symbol in the equation is bound live to space Hover a term to isolate it in 3D or drag a vector directly and watch the calculus respond at 60 frames per second guided by a 55 word Socratic next step"
+  },
+  {
+    "id": "five_kernels",
+    "spoken": "Five composable WebGL two kernels cover the entire undergraduate STEM core—scalar surfaces, Maxwell vector curl, linear eigen-morphs, Fourier wave harmonics, and chiral molecules.",
+    "expect": "Five composable WebGL 2 kernels cover the entire undergraduate STEM core scalar surfaces Maxwell vector curl linear eigen morphs Fourier wave harmonics and chiral molecules"
+  },
+  {
+    "id": "a11y_firefox",
+    "spoken": "Accessibility is native to the math, verified at sixty frames per second on Mozilla Firefox and Chrome. Navigate three-D by keyboard with synchronized screen-reader narration, stereo harmonic sonification, and neuro-typography.",
+    "expect": "Accessibility is native to the math verified at 60 frames per second on Mozilla Firefox and Chrome Navigate 3D by keyboard with synchronized screen reader narration stereo harmonic sonification and neuro typography"
+  },
+  {
+    "id": "breathing",
+    "spoken": "When late-night exam frustration spikes, a ninety-second somatic particle-breathing reset lowers cognitive load so working memory recovers—backed by peer-reviewed retention gains.",
+    "expect": "When late night exam frustration spikes a 90 second somatic particle breathing reset lowers cognitive load so working memory recovers backed by peer reviewed retention gains"
+  },
+  {
+    "id": "proof_share",
+    "spoken": "Share any lab in one click through Momen's headless GraphQL gallery or offline URL permalinks—proven by one hundred forty-nine math and fuzz tests, thirty cross-browser checks, and zero eval.",
+    "expect": "Share any lab in one click through Momen's headless GraphQL gallery or offline URL permalinks proven by 149 math and fuzz tests 30 cross browser checks and zero eval"
+  },
+  {
+    "id": "outro",
+    "spoken": "Built with Adaption Labs, Anakin, Momen, CodeCrafters, Mobbin, and Rise Research for Ryze Hacks twenty twenty-six. Stop memorizing flat symbols in the dark. Step inside them—with LucidField.",
+    "expect": "Built with Adaption Labs Anakin Momen CodeCrafters Mobbin and Rise Research for Ryze Hacks 2026 Stop memorizing flat symbols in the dark Step inside them with LucidField"
+  }
+]

@@ -1,0 +1,131 @@
+1
+00:00:00,467 --> 00:00:04,245
+It's 11:47 PM before a calculus midterm.
+
+2
+00:00:04,112 --> 00:00:08,984
+Across 110,000 university records, one grade below C
+
+3
+00:00:08,850 --> 00:00:13,267
+cuts STEM graduation odds from 48% down to 33%.
+
+4
+00:00:14,300 --> 00:00:19,112
+67% of students memorize flat symbols without intuition.
+
+5
+00:00:18,978 --> 00:00:22,871
+Raw AI 3D codegen fails over 72% of the time.
+
+6
+00:00:22,738 --> 00:00:27,800
+Broken geometry, runtime crashes, and hallucinated physics.
+
+7
+00:00:29,000 --> 00:00:32,879
+Meet LucidField. Not another AI study chatbot.
+
+8
+00:00:32,746 --> 00:00:37,277
+A neuro-symbolic studio that compiles any STEM concept
+
+9
+00:00:37,143 --> 00:00:41,267
+into verified, touchable 3D in under 1.2 seconds.
+
+10
+00:00:42,633 --> 00:00:48,961
+Built for Ryze Hacks 2026, LucidField starts calm: zero streaks, zero guilt.
+
+11
+00:00:48,827 --> 00:00:53,769
+Paste any equation, slide, or live MIT OpenCourseWare link,
+
+12
+00:00:53,636 --> 00:00:57,600
+and Anakin extracts the lecture math instantly.
+
+13
+00:00:58,767 --> 00:01:04,275
+Adaption Labs compiles a typed mathematical scene, never raw eval JavaScript.
+
+14
+00:01:04,141 --> 00:01:08,882
+Our post-hoc verifier checks gradients, eigenvalues, and chirality
+
+15
+00:01:08,748 --> 00:01:13,000
+to under one part in a million, with calibrated confidence.
+
+16
+00:01:14,133 --> 00:01:19,685
+Every symbol in the equation is bound live to 3D space.
+
+17
+00:01:19,552 --> 00:01:25,991
+Hover a term to isolate it, or drag a vector directly at 60 FPS.
+
+18
+00:01:25,858 --> 00:01:29,833
+Guided by a 55-word Socratic next step.
+
+19
+00:01:30,967 --> 00:01:36,401
+Five composable WebGL2 kernels cover the undergraduate STEM core.
+
+20
+00:01:36,267 --> 00:01:41,130
+Scalar surfaces, Maxwell vector curl, linear eigen-morphs,
+
+21
+00:01:40,997 --> 00:01:44,800
+Fourier wave harmonics, and chiral molecules.
+
+22
+00:01:46,033 --> 00:01:52,317
+Accessibility is native to the math, verified at 60 FPS on Firefox and Chrome.
+
+23
+00:01:52,184 --> 00:01:56,812
+Navigate 3D by keyboard with synchronized ARIA narration,
+
+24
+00:01:56,678 --> 00:02:00,833
+stereo harmonic sonification, and neuro-typography.
+
+25
+00:02:02,133 --> 00:02:07,625
+When late-night exam frustration spikes, a 90-second somatic breathing reset
+
+26
+00:02:07,492 --> 00:02:11,080
+lowers cognitive load so working memory recovers.
+
+27
+00:02:10,946 --> 00:02:13,900
+Backed by peer-reviewed retention gains.
+
+28
+00:02:15,267 --> 00:02:21,157
+Share any lab in one click via Momen GraphQL or offline URL permalinks.
+
+29
+00:02:21,023 --> 00:02:23,914
+Proven by 149 math and fuzz tests,
+
+30
+00:02:23,780 --> 00:02:27,400
+30 cross-browser E2E checks, and zero eval.
+
+31
+00:02:28,733 --> 00:02:36,655
+Built with Adaption Labs, Anakin, Momen, CodeCrafters, Mobbin, and Rise Research.
+
+32
+00:02:36,522 --> 00:02:40,597
+Stop memorizing flat symbols in the dark.
+
+33
+00:02:40,464 --> 00:02:43,867
+Step inside them, with LucidField.
