@@ -6,7 +6,7 @@ const APP_URL = process.env.NEXT_PUBLIC_APP_URL ?? "https://lucidfield.duckdns.o
 
 export const metadata: Metadata = {
   metadataBase: new URL(APP_URL),
-  title: "LucidField — Neuro-Symbolic 3D Scientific Concept Studio",
+  title: "LucidField",
   description:
     "Turn any undergraduate STEM equation, slide, or university syllabus URL into a post-hoc verified, touchable 3D studio in under 1.2 seconds.",
   keywords: [

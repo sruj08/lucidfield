@@ -35,7 +35,7 @@ jobs:
             <head>
               <meta charset="utf-8" />
               <meta name="viewport" content="width=device-width, initial-scale=1" />
-              <title>LucidField — Neuro-Symbolic 3D Scientific Concept Studio</title>
+              <title>LucidField</title>
               <meta name="description" content="Turn any undergraduate STEM equation, slide, or syllabus URL into a post-hoc verified 3D studio." />
               <meta property="og:image" content="./og-image.png" />
               <link rel="icon" href="./favicon.ico" />
