@@ -1,0 +1,55 @@
+# LucidField — Full Technical & Hackathon Context (`llms-full.txt`)
+
+- **Product Name:** LucidField (`https://lucidfield.duckdns.org` · `https://lucidfield.vercel.app`)
+- **Repository:** `https://github.com/sruj08/lucidfield`
+- **GitHub Pages Portal:** `https://sruj08.github.io/lucidfield/`
+- **Event:** Ryze Hacks 2026 (Undergraduate Division)
+- **Target Tracks:** Best AI in Education · Best Accessible Education · Best Wellbeing & Productivity · Best Design
+
+## 1. Problem & Peer-Reviewed Motivation
+- Across 110,000 university student records (*Hatfield et al., PNAS Nexus 2022*), a single grade below C in an introductory STEM weed-out course drops STEM degree completion by nearly a third, while 67% of students report memorizing flat equations without conceptual intuition (*Seymour & Hunter 2020*).
+- Raw LLM-to-Three.js code generation fails 72.2%–80.1% of the time (*WorldCoder-Bench, arXiv:2606.01869*) on NaN geometry, syntax drift, and unverified physics.
+- Passive 3D videos yield zero/negative effect for low-spatial and ADHD learners compared with direct interactive 3D manipulation (`ES = +0.45, p < .002`), while 90-second structured micro-breaks improve undergrad retention (*Frontiers in Psychology, Aug 2025*).
+
+## 2. Neuro-Symbolic Pipeline (Zero `eval()`)
+1. **Inputs:** Natural-language prompt, explicit equation (`z = sin(x) * cos(y)`), uploaded slide/notebook photo, or live HTTPS course URL (MIT OCW `18.06`/`18.02`, OpenStax Physics, LibreTexts Organic Chemistry).
+2. **Compilation & Ingest:**
+   - `POST /api/compile`: Calls Adaption Labs (`qwen3.5-397b`) with `AbortSignal.timeout(6500)` and `< 35ms` deterministic offline fallback.
+   - `POST /api/ingest`: Validates public HTTPS URLs with strict SSRF protection (blocking localhost, RFC1918, cloud metadata `169.254.169.254`, IPv6 literals, numeric IP bypasses, non-HTTPS) and scrapes syllabus math via Anakin.
+   - `POST /api/coach`: Generates calm, actionable Socratic guidance strictly clamped to `<= 55` words.
+3. **Post-Hoc Mathematical Invariant Verifier & Calibrated Uncertainty (`verifier.ts`):**
+   - `SCALAR_SURFACE`: Central-difference vs. exact symbolic gradient residuals (`< 1e-5`) and domain finiteness audit.
+   - `VECTOR_FIELD`: Symbolic vs. numerical divergence and curl residuals (`< 1e-5`) + RK4 stability.
+   - `LINEAR_TRANSFORM`: Real eigenpair residual `||Av - λv|| < 1e-6`, trace/determinant spectral identities, and complex-conjugate rotation disclosure.
+   - `WAVE_FOURIER`: Parseval energy conservation (`< 1e-4`).
+   - `STEREO_MOLECULE`: Physical bond length bounds (`0.4–3.5 Å`) and element-permutation-aware Kabsch `SO(3)` mirror RMSD chirality proof.
+   - Assigns calibrated epistemic uncertainty tiers: `VERIFIED_EXACT`, `IDEALIZED_ANALOGUE`, or `SAFE_PRESET_REPAIR`.
+
+## 3. 15 Canonical Undergraduate STEM Presets
+1. `eigen-morph-3d` (Linear Algebra — Eigen-Morph 3D Lattice)
+2. `calc3-saddle` (Calculus III — Hyperbolic Paraboloid Saddle)
+3. `maxwell-curl` (Electromagnetism — Maxwell Magnetic Curl Vortex)
+4. `fourier-square` (Waves & Signals — Fourier Harmonic Synthesis)
+5. `orgo-chiral-rs` (Organic Chemistry — R/S Enantiomer Chirality CHBrClF)
+6. `calc3-gaussian-peak` (Calculus III — Gaussian Bell & Steepest Ascent)
+7. `calc3-ripple-interference` (Calculus III — Radial Standing Ripple Surface)
+8. `linalg-shear-3d` (Linear Algebra — Volume-Preserving 3D Shear, det = 1)
+9. `linalg-rotation-axis` (Linear Algebra — 3D Rotation & Complex Eigenvalues)
+10. `em-dipole-sink` (Electromagnetism — Gauss Law Radial Source & Sink)
+11. `em-helical-lorentz` (Electromagnetism — Helical Lorentz Cyclotron Flow)
+12. `waves-beat-packet` (Waves & Signals — Wave Packet & Acoustic Beats)
+13. `waves-standing-harmonics` (Waves & Signals — Harmonic String Overtones)
+14. `orgo-l-alanine` (Organic Chemistry — L-Alanine (S)-Stereocenter)
+15. `orgo-achiral-dcm` (Organic Chemistry — Achiral CH2Cl2 Symmetry Plane)
+
+## 4. Accessibility, Calm Wellbeing & Sharing
+- **WCAG 2.1 AA Verified (`0` Axe violations):** Keyboard Arrow/WASD 3D probe navigation, synchronized ARIA `role="tree"` scene tree, continuous stereo WebAudio harmonic sonification (`setTargetAtTime` zero-pop ramps + `1 : 5/4 : 3/2` lock chord), Atkinson Hyperlegible neuro-typography, high-contrast dark 3D stage, and 6-language narration (`EN`, `HI`, `AR` with RTL, `ES`, `ZH`, `FR`).
+- **Calm Non-Punitive Pacing:** `"How are you arriving?"` (`Rough | Low | Okay | Good`) shapes progressive disclosure with zero streaks or guilt, paired with an in-stage 90-second 4-4-6 somatic breathing reset (`prefers-reduced-motion` compliant).
+- **Zero-Wall Sharing:** Lossless `#ir=` Base64URL permalinks (reproducible 100% offline in incognito) + Momen Guest GraphQL Community 3D Labs gallery.
+
+## 5. Security & Verification Summary
+- `149 / 149` Vitest unit & 1,000-expression XSS/NaN fuzz tests passing.
+- `30 / 30` Playwright E2E + Axe WCAG AA tests passing across Chromium and Mozilla Firefox.
+- `0` production dependency vulnerabilities (`pnpm audit --prod`).
+- `0` leaked secrets across built client bundles (`verify-production-hygiene.mjs`).
+- Strict `Content-Security-Policy` (zero `unsafe-eval`), `Strict-Transport-Security` (HSTS preload), `Cross-Origin-Opener-Policy`, `X-Content-Type-Options: nosniff`, `X-Frame-Options: DENY`, and per-IP sliding-window rate limiting.

@@ -33,6 +33,8 @@ const REQUIRED_PUBLIC_ASSETS = [
   "og-image.png",
   "twitter-image.png",
   "site.webmanifest",
+  "llms.txt",
+  "llms-full.txt",
 ];
 
 function walkFiles(dir, out = []) {

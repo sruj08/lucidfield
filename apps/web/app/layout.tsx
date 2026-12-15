@@ -2,11 +2,48 @@ import type { Metadata } from "next";
 import "katex/dist/katex.min.css";
 import "./globals.css";
 
+const APP_URL = process.env.NEXT_PUBLIC_APP_URL ?? "https://lucidfield.duckdns.org";
+
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_APP_URL ?? "https://lucidfield.duckdns.org"),
+  metadataBase: new URL(APP_URL),
   title: "LucidField — Neuro-Symbolic 3D Scientific Concept Studio",
   description:
-    "Turn any undergraduate STEM equation, slide, or university syllabus URL into a verified, touchable 3D studio in under 1.2 seconds.",
+    "Turn any undergraduate STEM equation, slide, or university syllabus URL into a post-hoc verified, touchable 3D studio in under 1.2 seconds.",
+  keywords: [
+    "LucidField",
+    "Ryze Hacks 2026",
+    "neuro-symbolic AI",
+    "3D STEM visualization",
+    "Calculus III",
+    "Linear Algebra",
+    "Electromagnetism",
+    "Organic Chemistry chirality",
+    "WebGL2",
+    "accessible STEM education",
+    "WebAudio sonification",
+  ],
+  authors: [
+    { name: "sruj08", url: "https://github.com/sruj08" },
+    { name: "harshadd-ops", url: "https://github.com/harshadd-ops" },
+    { name: "mridulbansal4", url: "https://github.com/mridulbansal4" },
+  ],
+  alternates: {
+    canonical: "/",
+    types: {
+      "text/plain": "/llms.txt",
+    },
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-snippet": -1,
+      "max-image-preview": "large",
+      "max-video-preview": -1,
+    },
+  },
   manifest: "/site.webmanifest",
   icons: {
     icon: [
@@ -19,6 +56,8 @@ export const metadata: Metadata = {
     apple: [{ url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
   },
   openGraph: {
+    url: APP_URL,
+    siteName: "LucidField",
     title: "LucidField — Neuro-Symbolic 3D Scientific Concept Studio",
     description:
       "Step inside any STEM equation. Post-hoc verified 3D math, stereo sonification, and calm multisensory pacing.",
@@ -31,6 +70,45 @@ export const metadata: Metadata = {
     description: "Turn any undergraduate STEM concept into a verified, touchable 3D studio.",
     images: ["/twitter-image.png"],
   },
+};
+
+const STRUCTURED_DATA = {
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  name: "LucidField",
+  alternateName: "LucidField Neuro-Symbolic 3D Scientific Concept Compiler",
+  url: APP_URL,
+  applicationCategory: "EducationalApplication",
+  operatingSystem: "Any (WebGL2 Browser — Chrome, Mozilla Firefox, Safari)",
+  isAccessibleForFree: true,
+  inLanguage: ["en", "hi", "ar", "es", "zh", "fr"],
+  description:
+    "Neuro-symbolic 3D scientific concept compiler and calm multisensory studio for Calculus III, Linear Algebra, Electromagnetism, Waves & Signals, and Organic Chemistry, verified post-hoc by deterministic mathematical invariants.",
+  softwareVersion: "0.1.0",
+  codeRepository: "https://github.com/sruj08/lucidfield",
+  featureList: [
+    "Zero-eval recursive-descent Pratt mathematical AST compiler",
+    "Post-hoc mathematical invariant verifier with calibrated epistemic uncertainty",
+    "5 WebGL2 PBR kernels: Scalar Surface, Vector Field (RK4), Linear Transform (Eigen), Wave Fourier, Stereo Molecule (Kabsch SO(3))",
+    "Live university syllabus URL ingestion (MIT OCW, OpenStax, LibreTexts)",
+    "Bi-directional color-linked KaTeX equations and 55-word Socratic coach",
+    "Continuous stereo WebAudio harmonic sonification and synchronized ARIA 3D scene tree",
+    "Calm non-punitive pacing and 90-second somatic breathing reset",
+    "Lossless offline #ir= URL permalinks and Momen Guest GraphQL community gallery",
+  ],
+  accessibilityFeature: [
+    "ARIA live region",
+    "fullKeyboardControl",
+    "highContrastDisplay",
+    "readingOrder",
+    "auditoryDescriptions",
+  ],
+  accessibilityAPI: "ARIA",
+  author: [
+    { "@type": "Person", name: "sruj08", url: "https://github.com/sruj08" },
+    { "@type": "Person", name: "harshadd-ops", url: "https://github.com/harshadd-ops" },
+    { "@type": "Person", name: "mridulbansal4", url: "https://github.com/mridulbansal4" },
+  ],
 };
 
 export default function RootLayout({
@@ -46,6 +124,11 @@ export default function RootLayout({
         <link
           rel="stylesheet"
           href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Google+Sans+Flex:opsz,wght@8..144,300..600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+        />
+        <link rel="alternate" type="text/plain" title="LLM Context" href="/llms.txt" />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(STRUCTURED_DATA) }}
         />
       </head>
       <body className="bg-[#faf9f9] text-[#1f1f1f]">

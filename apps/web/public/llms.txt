@@ -1,0 +1,23 @@
+# LucidField — Neuro-Symbolic 3D Scientific Concept Compiler & Calm Multisensory Studio
+
+> Live Production Studio: https://lucidfield.duckdns.org
+> Backup Vercel Edge URL: https://lucidfield.vercel.app
+> Source Repository: https://github.com/sruj08/lucidfield
+> Built for: Ryze Hacks 2026 (Undergraduate Division · Best AI in Education · Best Accessible Education · Best Wellbeing & Productivity · Best Design)
+
+LucidField turns any undergraduate STEM equation, whiteboard/slide image, or live university syllabus URL (MIT OCW, OpenStax, LibreTexts) into a **post-hoc verified, touchable 3D studio** in under 1.2 seconds — with zero login walls, 60 FPS WebGL2 PBR parity across Mozilla Firefox and Chrome, continuous stereo WebAudio sonification, synchronized ARIA scene trees in 6 languages, and a non-punitive 90-second somatic breathing reset.
+
+## Core Architecture
+- [Full Technical Reference](/llms-full.txt): Detailed breakdown of the zero-eval Pratt math AST compiler, Zod `ConceptSceneIR` schema, post-hoc invariant verifier, 5 WebGL2 kernels, 15 canonical STEM presets, and security posture.
+- [Design Token Specimen](/design-specimen.html): Verified typography, spacing, contrast, and tactile motion tokens.
+- [Health & Verifier Self-Check](/api/health): Live JSON status returning deterministic mathematical verifier residual (`< 1e-14`).
+
+## 5 Composable Mathematical Kernels
+1. **SCALAR_SURFACE**: Topographic ceramic surfaces `z = f(x, y)` with exact symbolic partial derivatives, etched polar tangent disc, crimson gradient vector, and gimbal plumb-line.
+2. **VECTOR_FIELD**: 3D `InstancedMesh` vector lattice, volumetric `TubeGeometry` 4th-order Runge-Kutta (`RK4`) streamlines (`< 0.1%` circular drift), and an interactive Maxwell anemometer curl/divergence probe.
+3. **LINEAR_TRANSFORM**: 3×3 matrix lattice morphing with critically damped springs, exact real spectral eigen-rails (`||Av - λv|| < 1e-6`), deformed unit ellipsoid, and same-frame eigenvector alignment lock.
+4. **WAVE_FOURIER**: Multi-harmonic 3D wave superposition with separated overtone ribbons, 56 `InstancedMesh` comb oscillator pins, and Parseval energy verification (`< 1e-4`).
+5. **STEREO_MOLECULE**: Crystallographic 3D enantiomers with single/double/triple machined bond rods, framed optical mirror slab, and element-permutation-aware Kabsch `SO(3)` mirror RMSD chirality proof.
+
+## Team / Contributors
+- `@sruj08` · `@harshadd-ops` · `@mridulbansal4`
