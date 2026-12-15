@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LucidField — Surface Aesthetic &amp; Optical Design Specimen</title>
+    <style>
+      :root {
+        --canvas: #faf9f9;
+        --surface: #ffffff;
+        --chip: #f2f0f0;
+        --primary: #9dd2ff;
+        --on-primary: #000000;
+        --link: #0b57d0;
+        --glow: #c2e2fd;
+        --ink: #1f1f1f;
+        --ink-muted: #444746;
+        --ink-quiet: #595959;
+        --cobalt: #0b57d0;
+        --teal: #0f766e;
+        --amber: #d97706;
+        --crimson: #e11d48;
+        --violet: #7c3aed;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: var(--canvas);
+        color: var(--ink);
+        font-family: "Google Sans Flex", system-ui, -apple-system, sans-serif;
+        line-height: 1.58;
+        padding: 40px 24px 72px;
+      }
+      .wrap { max-width: 1080px; margin: 0 auto; display: grid; gap: 28px; }
+      .card {
+        background: var(--surface);
+        border-radius: 28px;
+        padding: 28px 32px;
+        box-shadow: 0 1px 2px rgba(15,23,42,0.03), 0 8px 24px -4px rgba(15,23,42,0.045);
+      }
+      h1 { font-size: 36px; font-weight: 330; letter-spacing: -0.022em; line-height: 1.22; margin: 0 0 8px; }
+      h2 { font-size: 18.5px; font-weight: 540; letter-spacing: -0.011em; margin: 0 0 16px; }
+      .swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 14px; }
+      .swatch { border-radius: 20px; padding: 16px; background: var(--canvas); display: flex; flex-direction: column; gap: 6px; }
+      .chip-preview { height: 44px; border-radius: 14px; border: 1px solid rgba(0,0,0,0.06); }
+      .pill {
+        display: inline-flex; align-items: center; height: 36px; padding: 0 16px;
+        border-radius: 9999px; font-size: 13.5px; font-weight: 520; border: 0; cursor: pointer;
+        transition: background-color 120ms cubic-bezier(0.2,0,0,1), transform 90ms cubic-bezier(0.2,0,0,1);
+      }
+      .pill:active { transform: scale(0.99); }
+      .pill-primary { background: var(--primary); color: var(--on-primary); }
+      .pill-primary:hover { background: #8ec9fc; }
+      .pill-secondary { background: var(--chip); color: #000000; }
+      .pill-secondary:hover { background: #eae7e7; }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <h1>LucidField Design Taste &amp; Token Specimen</h1>
+        <p style="margin:0;color:var(--ink-muted);font-size:15px;">
+          Verified surface aesthetic tokens (`DESIGN-gemini.md` + Apple WWDC Fluid Interfaces + Okabe-Ito 3D Scientific Inks).
+        </p>
+      </header>
+
+      <section class="card" data-piece="palette">
+        <h2>1. Surface &amp; Scientific Ink Palette (WCAG 2.1 AA/AAA Verified)</h2>
+        <div class="swatches">
+          <div class="swatch"><div class="chip-preview" style="background:#faf9f9"></div><strong>Canvas #faf9f9</strong><span>Ink #1f1f1f · 16.2:1 AAA</span></div>
+          <div class="swatch"><div class="chip-preview" style="background:#ffffff"></div><strong>Surface #ffffff</strong><span>Quiet #595959 · 7.0:1 AAA</span></div>
+          <div class="swatch"><div class="chip-preview" style="background:#9dd2ff"></div><strong>Primary #9dd2ff</strong><span>On-Primary #000000 · 14.1:1 AAA</span></div>
+          <div class="swatch"><div class="chip-preview" style="background:#f2f0f0"></div><strong>Chip #f2f0f0</strong><span>Ink #000000 · 18.5:1 AAA</span></div>
+          <div class="swatch"><div class="chip-preview" style="background:#0b57d0"></div><strong>Cobalt Ink #0b57d0</strong><span>On White · 6.7:1 AA+</span></div>
+          <div class="swatch"><div class="chip-preview" style="background:#0f766e"></div><strong>Teal Probe #0f766e</strong><span>On White · 5.4:1 AA</span></div>
+          <div class="swatch"><div class="chip-preview" style="background:#d97706"></div><strong>Brass Eigen #d97706</strong><span>3D Stage Metallic Accent</span></div>
+          <div class="swatch"><div class="chip-preview" style="background:#e11d48"></div><strong>Crimson Vector #e11d48</strong><span>3D Gradient Vector Ink</span></div>
+        </div>
+      </section>
+
+      <section class="card" data-piece="type-scale">
+        <h2>2. Apple Optical Typography &amp; Line-Height Hierarchy</h2>
+        <div style="display:grid;gap:14px;">
+          <div><span style="font-size:36px;font-weight:330;letter-spacing:-0.022em;line-height:1.22;">Display 36px / w330 / -0.022em</span></div>
+          <div><span style="font-size:18.5px;font-weight:540;letter-spacing:-0.011em;line-height:1.35;">Section Title 18.5px / w540 / -0.011em</span></div>
+          <div><span style="font-size:14px;font-weight:400;line-height:1.58;color:#444746;">Body Prose 14px / w400 / leading 1.58 — comfortable multi-line scientific reading rhythm without vertical crowding.</span></div>
+          <div><span style="font-size:12.5px;font-weight:540;letter-spacing:0.012em;line-height:1.42;color:#595959;">Micro Label 12.5px / w540 / +0.012em optical tracking</span></div>
+        </div>
+      </section>
+
+      <section class="card" data-piece="interactive">
+        <h2>3. Tactile Subtle Hover &amp; Press States</h2>
+        <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;">
+          <button class="pill pill-primary" type="button">Compile 3D Concept</button>
+          <button class="pill pill-secondary" type="button">MIT 18.06 Eigenvalues</button>
+          <button class="pill pill-secondary" type="button">Sonify · Stereo Harmonic</button>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>

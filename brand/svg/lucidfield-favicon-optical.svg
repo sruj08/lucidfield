@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none" role="img" aria-label="LucidField">
+  <defs>
+    <linearGradient id="lf-fav-bg" x1="8" y1="8" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#171C26"/>
+      <stop offset="50%" stop-color="#0B0E14"/>
+      <stop offset="100%" stop-color="#06080C"/>
+    </linearGradient>
+  </defs>
+  <!-- TRUE 16px-32px Optical Master: Expanded Open Ring Aperture (R_out=36, R_in=26) + High-Visibility Enlarged Core (r=14) + 12u (1.5px) Moat -->
+  <rect x="0" y="0" width="128" height="128" rx="28" fill="url(#lf-fav-bg)"/>
+  <rect x="2" y="2" width="124" height="124" rx="26" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="2"/>
+  <!-- Bold L-Axis snapped cleanly for 16px/32px -->
+  <path d="M 14 14 H 28 V 100 H 114 V 114 H 14 Z" fill="#EDF1F7"/>
+  <!-- Wide 16u (2.0px) Ink-Trap Gap [28..44] & [84..100], Thinned Open Ring [44..116]x[12..84] -> cx=80, cy=48, R_out=36, R_in=26 -->
+  <path fill-rule="evenodd" d="M 80 12 A 36 36 0 1 0 80 84 A 36 36 0 1 0 80 12 Z M 80 22 A 26 26 0 1 1 80 74 A 26 26 0 1 1 80 22 Z" fill="#EDF1F7"/>
+  <!-- Enlarged Pure Flat Cobalt Core (r=13 -> 3.25px diameter at 16px, 13u = 1.625px crisp black moat) -->
+  <circle cx="80" cy="48" r="13" fill="#2570F0"/>
+</svg>

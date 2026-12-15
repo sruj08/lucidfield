@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none" role="img" aria-labelledby="lf-tl-title">
+  <title id="lf-tl-title">LucidField — Floating Graphite Mark (For Light Surfaces)</title>
+  <defs>
+    <linearGradient id="tl-metal" x1="112" y1="112" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#171A21"/>
+      <stop offset="45%" stop-color="#0C0E13"/>
+      <stop offset="100%" stop-color="#07080B"/>
+    </linearGradient>
+    <linearGradient id="tl-core" x1="272" y1="192" x2="320" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2D7CF6"/>
+      <stop offset="52%" stop-color="#0B57D0"/>
+      <stop offset="100%" stop-color="#083D96"/>
+    </linearGradient>
+    <filter id="tl-shadow" x="-8%" y="-8%" width="118%" height="120%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#0A0C10" flood-opacity="0.09"/>
+      <feDropShadow dx="0" dy="1" stdDeviation="1" flood-color="#0A0C10" flood-opacity="0.09"/>
+    </filter>
+  </defs>
+  <g filter="url(#tl-shadow)">
+    <path d="M 112 112 H 148 V 364 H 400 V 400 H 112 Z" fill="url(#tl-metal)"/>
+    <path d="M 112.75 399.25 V 112.75 H 147.25" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1.4" stroke-linecap="square"/>
+    <path fill-rule="evenodd" d="M 296 112 A 104 104 0 1 0 296 320 A 104 104 0 1 0 296 112 Z M 296 148 A 68 68 0 1 1 296 284 A 68 68 0 1 1 296 148 Z" fill="url(#tl-metal)"/>
+    <path d="M 222.5 289.5 A 103.2 103.2 0 0 1 369.5 142.5" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1.4" stroke-linecap="round"/>
+    <circle cx="296" cy="216" r="24" fill="url(#tl-core)"/>
+  </g>
+</svg>

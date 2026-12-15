@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none" role="img" aria-labelledby="lf-ml-title">
+  <title id="lf-ml-title">LucidField — 1-Bit Monochrome Stamp (Pure White)</title>
+  <path d="M 112 112 H 148 V 364 H 400 V 400 H 112 Z" fill="#FFFFFF"/>
+  <path fill-rule="evenodd" d="M 296 112 A 104 104 0 1 0 296 320 A 104 104 0 1 0 296 112 Z M 296 148 A 68 68 0 1 1 296 284 A 68 68 0 1 1 296 148 Z" fill="#FFFFFF"/>
+  <circle cx="296" cy="216" r="24" fill="#FFFFFF"/>
+</svg>

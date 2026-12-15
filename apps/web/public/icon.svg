@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="lf-icon-bg" x1="8" y1="8" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#171C26"/>
+      <stop offset="50%" stop-color="#0B0E14"/>
+      <stop offset="100%" stop-color="#06080C"/>
+    </linearGradient>
+  </defs>
+  <!-- LucidField Size-Mastered Optical Favicon (16px-64px pixel-grid snapped with 1.5px+ ink-trap moat) -->
+  <rect x="0" y="0" width="128" height="128" rx="28" fill="url(#lf-icon-bg)"/>
+  <rect x="2" y="2" width="124" height="124" rx="26" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="2"/>
+  <path d="M 14 14 H 28 V 100 H 114 V 114 H 14 Z" fill="#EDF1F7"/>
+  <path fill-rule="evenodd" d="M 80 12 A 36 36 0 1 0 80 84 A 36 36 0 1 0 80 12 Z M 80 22 A 26 26 0 1 1 80 74 A 26 26 0 1 1 80 22 Z" fill="#EDF1F7"/>
+  <circle cx="80" cy="48" r="13" fill="#2570F0"/>
+</svg>

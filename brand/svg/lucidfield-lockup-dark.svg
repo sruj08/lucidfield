@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 400" width="1440" height="400" fill="none" role="img" aria-labelledby="lf-ld-title lf-ld-desc">
+  <title id="lf-ld-title">LucidField — Flagship Horizontal Lockup (Obsidian Edition)</title>
+  <desc id="lf-ld-desc">LucidField architectural monolith emblem locked top-and-bottom flush with the LucidField wordmark and Neuro-Symbolic 3D Studio descriptor on anodized obsidian.</desc>
+  <defs>
+    <linearGradient id="ld-bg" x1="0" y1="0" x2="1440" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#11151E"/>
+      <stop offset="48%" stop-color="#0A0D13"/>
+      <stop offset="100%" stop-color="#05070B"/>
+    </linearGradient>
+
+    <radialGradient id="ld-sheen" cx="22%" cy="18%" r="68%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.048"/>
+      <stop offset="50%" stop-color="#9DD2FF" stop-opacity="0.01"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="ld-metal" x1="112" y1="112" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7F9FC"/>
+      <stop offset="40%" stop-color="#E4E9F1"/>
+      <stop offset="100%" stop-color="#B6C0CF"/>
+    </linearGradient>
+
+    <filter id="ld-grain" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="3" seed="11" stitchTiles="stitch" result="n"/>
+      <feColorMatrix type="saturate" values="0" in="n" result="m"/>
+      <feComponentTransfer in="m" result="s"><feFuncA type="linear" slope="0.032"/></feComponentTransfer>
+      <feComposite in="s" in2="SourceGraphic" operator="in"/>
+    </filter>
+
+    <filter id="ld-ao" x="-6%" y="-6%" width="114%" height="116%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#02050B" flood-opacity="0.42"/>
+    </filter>
+  </defs>
+
+  <rect width="1440" height="400" fill="url(#ld-bg)"/>
+  <rect width="1440" height="400" fill="url(#ld-sheen)"/>
+  <rect width="1440" height="400" fill="#FFFFFF" filter="url(#ld-grain)"/>
+  <rect x="0.75" y="0.75" width="1438.5" height="398.5" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1.5"/>
+
+  <!-- Emblem (150x150, x: 336..486, y: 125..275; tight 36px Gestalt proximity gap -> text x=522) -->
+  <g transform="translate(336 125) scale(0.520833) translate(-112 -112)" filter="url(#ld-ao)">
+    <path d="M 112 112 H 148 V 365 H 400 V 400 H 112 Z" fill="url(#ld-metal)"/>
+    <path fill-rule="evenodd" d="M 296 112 A 104 104 0 1 0 296 320 A 104 104 0 1 0 296 112 Z M 296 148 A 68 68 0 1 1 296 284 A 68 68 0 1 1 296 148 Z" fill="url(#ld-metal)"/>
+    <circle cx="296" cy="216" r="24" fill="#2570F0"/>
+  </g>
+
+  <!-- Monolithic Weight-Matched Wordmark (Lucid 700 / Field 500 matching architectural stroke authority) -->
+  <text
+    x="522"
+    y="212"
+    font-family="'Plus Jakarta Sans', 'Google Sans Flex', 'Avenir Next', sans-serif"
+    font-size="122"
+    letter-spacing="-2.6"
+    font-kerning="normal"
+    text-rendering="geometricPrecision"
+  ><tspan font-weight="700" fill="#EDF1F7">Lucid</tspan><tspan dx="2" font-weight="500" fill="#C4CDD9">Field</tspan></text>
+
+  <!-- Descriptor Baseline Grounded Flush with Emblem L-Foot (y=275) -->
+  <text
+    x="528"
+    y="275"
+    fill="#96A0B2"
+    font-family="'Plus Jakarta Sans', 'Google Sans Flex', 'Avenir Next', sans-serif"
+    font-size="21.5"
+    font-weight="600"
+    letter-spacing="6.1"
+    font-kerning="normal"
+    text-rendering="geometricPrecision"
+  >NEURO-SYMBOLIC 3D STUDIO</text>
+</svg>

@@ -1,0 +1,248 @@
+/* Tailwind CSS v4 - Must be first (per HeroUI v3 skill) */
+@import "tailwindcss";
+
+/* HeroUI v3 styles - Must be after Tailwind */
+@import "@heroui/styles";
+
+:root {
+  /* DESIGN-gemini.md Exact Surface & Accent Palette */
+  --gemini-primary: #9dd2ff;
+  --gemini-primary-hover: #8ec9fc;
+  --gemini-primary-active: #7ec0fa;
+  --gemini-on-primary: #000000;
+  --gemini-link: #0b57d0;
+  --gemini-glow: #c2e2fd;
+  --gemini-canvas: #faf9f9;
+  --gemini-surface: #ffffff;
+  --gemini-chip: #f2f0f0;
+  --gemini-chip-hover: #eae7e7;
+  --gemini-chip-active: #e1dede;
+  --gemini-ink: #1f1f1f;
+  --gemini-ink-black: #000000;
+  --gemini-ink-muted: #444746;
+  --gemini-ink-icon: #727676;
+  --gemini-ink-quiet: #595959;
+  --gemini-on-image: #ffffff;
+
+  /* Okabe-Ito 3D Scientific Ink Palette (inside #ffffff optical stage only) */
+  --ink-cobalt: #0b57d0;
+  --ink-teal: #0f766e;
+  --ink-amber: #d97706;
+  --ink-crimson: #e11d48;
+  --ink-violet: #7c3aed;
+
+  /* HeroUI v3 Semantic Variable Overrides aligned to DESIGN-gemini.md */
+  --background: var(--gemini-canvas);
+  --foreground: var(--gemini-ink);
+  --surface: var(--gemini-surface);
+  --accent: var(--gemini-primary);
+  --accent-foreground: var(--gemini-on-primary);
+  --default: var(--gemini-chip);
+  --default-foreground: var(--gemini-ink-black);
+  --focus: var(--gemini-link);
+}
+
+html {
+  scrollbar-gutter: stable;
+  background-color: var(--gemini-canvas);
+  color: var(--gemini-ink);
+  font-family: "Google Sans Flex", var(--font-sans-fallback), system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  font-optical-sizing: auto;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  background-color: var(--gemini-canvas);
+  color: var(--gemini-ink);
+  line-height: 1.55;
+}
+
+a,
+button,
+[role="button"],
+input,
+select,
+textarea {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+@layer base {
+  button:not(:disabled):not([aria-disabled="true"]),
+  [role="button"]:not(:disabled):not([aria-disabled="true"]) {
+    cursor: pointer;
+  }
+}
+
+/* Apple WWDC Optical Typography Hierarchy */
+.type-display {
+  font-optical-sizing: auto;
+  letter-spacing: -0.022em;
+  line-height: 1.22;
+}
+
+.type-section-title {
+  font-optical-sizing: auto;
+  letter-spacing: -0.011em;
+  line-height: 1.35;
+}
+
+.type-body-prose {
+  letter-spacing: 0.002em;
+  line-height: 1.58;
+}
+
+.type-micro-label {
+  letter-spacing: 0.012em;
+  line-height: 1.42;
+}
+
+/* Elevation Tokens */
+.shadow-gemini-l1 {
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03), 0 8px 24px -4px rgba(15, 23, 42, 0.045);
+}
+
+.shadow-gemini-l2 {
+  box-shadow: 0 2px 10px -2px rgba(15, 23, 42, 0.12), 0 1px 3px rgba(15, 23, 42, 0.06);
+}
+
+/* Apple-Grade Subtle Tactile Micro-Interactions (Zero Rubbery Bounce) */
+.apple-pill {
+  transition:
+    background-color 120ms cubic-bezier(0.2, 0, 0, 1),
+    color 120ms cubic-bezier(0.2, 0, 0, 1),
+    box-shadow 120ms cubic-bezier(0.2, 0, 0, 1),
+    transform 90ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+.apple-pill:active:not(:disabled) {
+  transform: scale(0.99);
+}
+
+/* macOS Sidebar Row: Pure tonal response, zero geometric squish */
+.apple-rail-row {
+  transition:
+    background-color 110ms cubic-bezier(0.2, 0, 0, 1),
+    color 110ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+/* Interactive Gallery Cards */
+.apple-card-btn {
+  transition:
+    background-color 140ms cubic-bezier(0.2, 0, 0, 1),
+    box-shadow 160ms cubic-bezier(0.2, 0, 0, 1),
+    transform 140ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+.apple-card-btn:hover {
+  box-shadow: 0 4px 14px -4px rgba(15, 23, 42, 0.08);
+}
+
+.apple-card-btn:active {
+  transform: scale(0.993);
+}
+
+/* Origin-aware modal/sheet materialization */
+@keyframes appleSheetEnter {
+  from {
+    opacity: 0;
+    transform: translateY(6px) scale(0.992);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.apple-sheet-panel {
+  animation: appleSheetEnter 170ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Precision Machined Range Slider */
+.apple-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 6px;
+  border-radius: 9999px;
+  background: var(--gemini-chip);
+  outline: none;
+  transition: background-color 120ms ease;
+}
+
+.apple-slider:hover {
+  background: #e6e3e3;
+}
+
+.apple-slider:focus-visible {
+  box-shadow: 0 0 0 2px #ffffff, 0 0 0 4px var(--gemini-link);
+}
+
+.apple-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: #ffffff;
+  border: 2px solid var(--gemini-link);
+  box-shadow: 0 1px 4px rgba(15, 23, 42, 0.22);
+  cursor: pointer;
+  transition: transform 100ms ease, box-shadow 120ms ease;
+}
+
+.apple-slider::-webkit-slider-thumb:hover {
+  box-shadow: 0 2px 6px rgba(11, 87, 208, 0.28);
+}
+
+.apple-slider::-webkit-slider-thumb:active {
+  transform: scale(1.06);
+  background: #f0f7ff;
+}
+
+.apple-slider::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: #ffffff;
+  border: 2px solid var(--gemini-link);
+  box-shadow: 0 1px 4px rgba(15, 23, 42, 0.22);
+  cursor: pointer;
+}
+
+.neuro-typography {
+  font-family: var(--font-atkinson), system-ui, sans-serif;
+  word-spacing: 0.14em;
+  line-height: 1.74;
+  letter-spacing: 0.012em;
+}
+
+/* Apple Accessibility Media Signals (§14) */
+@media (prefers-reduced-motion: reduce) {
+  .apple-pill,
+  .apple-rail-row,
+  .apple-card-btn,
+  .apple-sheet-panel {
+    animation: none !important;
+    transition: opacity 140ms linear, background-color 140ms linear !important;
+    transform: none !important;
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .apple-translucent {
+    backdrop-filter: none !important;
+    background-color: #f2f0f0 !important;
+  }
+}
+
+@media (prefers-contrast: more) {
+  .shadow-gemini-l1,
+  .shadow-gemini-l2 {
+    outline: 1px solid #444746;
+  }
+}

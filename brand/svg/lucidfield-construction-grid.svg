@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" fill="none" role="img" aria-labelledby="lf-grid-title">
+  <title id="lf-grid-title">LucidField — Mathematical Construction Grid &amp; Optical Proofs</title>
+  <defs>
+    <linearGradient id="cg-bg" x1="0" y1="0" x2="1200" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1119"/>
+      <stop offset="100%" stop-color="#07090E"/>
+    </linearGradient>
+    <pattern id="minor-grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="#FFFFFF" stroke-opacity="0.032" stroke-width="1"/>
+    </pattern>
+    <pattern id="major-grid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <rect width="64" height="64" fill="url(#minor-grid)"/>
+      <path d="M 64 0 L 0 0 0 64" fill="none" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="720" fill="url(#cg-bg)"/>
+  <rect width="1200" height="720" fill="url(#major-grid)"/>
+
+  <!-- Header Blueprint Metadata -->
+  <text x="56" y="64" fill="#E6EBF2" font-family="'JetBrains Mono', 'Cascadia Mono', monospace" font-size="16" font-weight="500" letter-spacing="2.4">LUCIDFIELD // GEOMETRIC CONSTRUCTION SPEC REV 1.0</text>
+  <text x="56" y="88" fill="#7D8798" font-family="'JetBrains Mono', 'Cascadia Mono', monospace" font-size="12" letter-spacing="1.2">GRID 512x512 · MARK ENVELOPE 288x288 · TRIPLE INVARIANT GAP 44u · EIGENVECTOR SYMMETRY AXIS x + y = 512</text>
+
+  <!-- Scaled 1:1 Master Artboard Centered on Left Half (offset x=110, y=126, scale=1.0 -> 512x512 at [110..622, 126..638]) -->
+  <g transform="translate(110 126)">
+    <!-- 512x512 Outer Tile Bounds -->
+    <rect x="8" y="8" width="496" height="496" rx="112" stroke="#9DD2FF" stroke-opacity="0.22" stroke-width="1.2" stroke-dasharray="6 6"/>
+
+    <!-- Clear-Space Envelope (288x288 mark bounds [112..400]) -->
+    <rect x="112" y="112" width="288" height="288" stroke="#9DD2FF" stroke-opacity="0.45" stroke-width="1"/>
+
+    <!-- Construction Tangent Guide Extensions -->
+    <line x1="64" y1="112" x2="456" y2="112" stroke="#9DD2FF" stroke-opacity="0.26" stroke-width="1" stroke-dasharray="4 4"/>
+    <line x1="64" y1="400" x2="456" y2="400" stroke="#9DD2FF" stroke-opacity="0.26" stroke-width="1" stroke-dasharray="4 4"/>
+    <line x1="112" y1="64" x2="112" y2="456" stroke="#9DD2FF" stroke-opacity="0.26" stroke-width="1" stroke-dasharray="4 4"/>
+    <line x1="400" y1="64" x2="400" y2="456" stroke="#9DD2FF" stroke-opacity="0.26" stroke-width="1" stroke-dasharray="4 4"/>
+
+    <!-- Inner Axis & Gap Guides -->
+    <line x1="148" y1="88" x2="148" y2="432" stroke="#5AAEFF" stroke-opacity="0.25" stroke-width="1" stroke-dasharray="3 4"/>
+    <line x1="192" y1="88" x2="192" y2="432" stroke="#5AAEFF" stroke-opacity="0.25" stroke-width="1" stroke-dasharray="3 4"/>
+    <line x1="88" y1="320" x2="432" y2="320" stroke="#5AAEFF" stroke-opacity="0.25" stroke-width="1" stroke-dasharray="3 4"/>
+    <line x1="88" y1="364" x2="432" y2="364" stroke="#5AAEFF" stroke-opacity="0.25" stroke-width="1" stroke-dasharray="3 4"/>
+
+    <!-- 45-Degree Invariant Eigenvector Symmetry Axis: x + y = 512 -->
+    <line x1="68" y1="444" x2="444" y2="68" stroke="#4DA3FF" stroke-opacity="0.72" stroke-width="1.2" stroke-dasharray="8 5"/>
+
+    <!-- Highlighted Triple 44u Invariant Air-Gap Callout Bands -->
+    <rect x="148" y="206" width="44" height="20" fill="#0B57D0" fill-opacity="0.34" stroke="#9DD2FF" stroke-width="1"/>
+    <rect x="286" y="320" width="20" height="44" fill="#0B57D0" fill-opacity="0.34" stroke="#9DD2FF" stroke-width="1"/>
+    <rect x="319" y="206" width="44" height="20" fill="#0B57D0" fill-opacity="0.34" stroke="#9DD2FF" stroke-width="1"/>
+
+    <!-- Monolith Geometry Overlay -->
+    <path d="M 112 112 H 148 V 364 H 400 V 400 H 112 Z" fill="#E6EBF2" fill-opacity="0.14" stroke="#F4F7FA" stroke-width="1.8"/>
+    <path fill-rule="evenodd" d="M 296 112 A 104 104 0 1 0 296 320 A 104 104 0 1 0 296 112 Z M 296 148 A 68 68 0 1 1 296 284 A 68 68 0 1 1 296 148 Z" fill="#E6EBF2" fill-opacity="0.14" stroke="#F4F7FA" stroke-width="1.8"/>
+    <circle cx="296" cy="216" r="24" fill="#0B57D0" fill-opacity="0.55" stroke="#9DD2FF" stroke-width="1.8"/>
+
+    <!-- Concentric Construction Crosshair at (296, 216) -->
+    <line x1="280" y1="216" x2="312" y2="216" stroke="#FFFFFF" stroke-width="1"/>
+    <line x1="296" y1="200" x2="296" y2="232" stroke="#FFFFFF" stroke-width="1"/>
+
+    <!-- Dimension Annotations -->
+    <text x="170" y="200" text-anchor="middle" fill="#9DD2FF" font-family="'JetBrains Mono', monospace" font-size="11">44u</text>
+    <text x="320" y="346" fill="#9DD2FF" font-family="'JetBrains Mono', monospace" font-size="11">44u</text>
+    <text x="341" y="200" text-anchor="middle" fill="#9DD2FF" font-family="'JetBrains Mono', monospace" font-size="11">44u</text>
+    <text x="130" y="99" text-anchor="middle" fill="#E6EBF2" font-family="'JetBrains Mono', monospace" font-size="11">36u</text>
+    <text x="296" y="99" text-anchor="middle" fill="#E6EBF2" font-family="'JetBrains Mono', monospace" font-size="11">R_out = 104u · wall = 36u (1:1 uniform)</text>
+    <text x="412" y="64" fill="#4DA3FF" font-family="'JetBrains Mono', monospace" font-size="11">x + y = 512 (45°)</text>
+    <text x="256" y="438" text-anchor="middle" fill="#9DA7B8" font-family="'JetBrains Mono', monospace" font-size="11">288u × 288u SQUARE ENVELOPE</text>
+  </g>
+
+  <!-- Right-Side Engineering Specification Readout -->
+  <g transform="translate(700 156)">
+    <rect x="0" y="0" width="444" height="464" rx="16" fill="#0F141E" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>
+    <text x="28" y="42" fill="#9DD2FF" font-family="'JetBrains Mono', monospace" font-size="12" letter-spacing="2">ARCHITECTURAL INVARIANTS</text>
+    <line x1="28" y1="58" x2="416" y2="58" stroke="#FFFFFF" stroke-opacity="0.08"/>
+
+    <text x="28" y="92" fill="#FFFFFF" font-family="'Plus Jakarta Sans', sans-serif" font-size="15" font-weight="500">01 · Coordinate L-Axis Monolith</text>
+    <text x="28" y="114" fill="#8C96A8" font-family="'JetBrains Mono', monospace" font-size="12">M 112 112 H 148 V 364 H 400 V 400 H 112 Z</text>
+    <text x="28" y="134" fill="#8C96A8" font-family="'Plus Jakarta Sans', sans-serif" font-size="12.5">Orthogonal Cartesian axes + initial 'L'. Exact 36u wall.</text>
+
+    <text x="28" y="178" fill="#FFFFFF" font-family="'Plus Jakarta Sans', sans-serif" font-size="15" font-weight="500">02 · Lucid Optical Ring (Quadrant I)</text>
+    <text x="28" y="200" fill="#8C96A8" font-family="'JetBrains Mono', monospace" font-size="12">cx=296, cy=216 · R_out=104u, R_in=68u (36u wall)</text>
+    <text x="28" y="220" fill="#8C96A8" font-family="'Plus Jakarta Sans', sans-serif" font-size="12.5">1:1 uniform wall matching L; tangents flush to [112, 400].</text>
+
+    <text x="28" y="264" fill="#FFFFFF" font-family="'Plus Jakarta Sans', sans-serif" font-size="15" font-weight="500">03 · Verified Invariant Core (&lt; 1e-6)</text>
+    <text x="28" y="286" fill="#8C96A8" font-family="'JetBrains Mono', monospace" font-size="12">cx=296, cy=216 · r=24u · #0B57D0 Optical Cobalt</text>
+    <text x="28" y="306" fill="#8C96A8" font-family="'Plus Jakarta Sans', sans-serif" font-size="12.5">Concentric focal optic. Gap to ring = 68 - 24 = 44u.</text>
+
+    <text x="28" y="350" fill="#FFFFFF" font-family="'Plus Jakarta Sans', sans-serif" font-size="15" font-weight="500">04 · Triple 44u Negative-Space Rhythm</text>
+    <text x="28" y="372" fill="#8C96A8" font-family="'JetBrains Mono', monospace" font-size="12">gap(L_v, Ring) = gap(L_h, Ring) = gap(Ring, Core) = 44u</text>
+    <text x="28" y="392" fill="#8C96A8" font-family="'Plus Jakarta Sans', sans-serif" font-size="12.5">1.38px minimum clearance at 16px favicon -> zero bleed.</text>
+
+    <line x1="28" y1="416" x2="416" y2="416" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <text x="28" y="444" fill="#9DD2FF" font-family="'JetBrains Mono', monospace" font-size="11.5">LIGHTING: 135° KEY · OFFSET SHADOWS · ZERO NEON</text>
+  </g>
+</svg>

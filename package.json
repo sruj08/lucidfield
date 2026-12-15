@@ -1,0 +1,17 @@
+{
+  "name": "lucidfield-monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@11.9.0",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @lucidfield/web dev",
+    "build": "pnpm --filter @lucidfield/core build && pnpm --filter @lucidfield/web build",
+    "typecheck": "pnpm --filter @lucidfield/core typecheck && pnpm --filter @lucidfield/web typecheck",
+    "lint": "pnpm --filter @lucidfield/web lint",
+    "test": "pnpm --filter @lucidfield/core test",
+    "test:e2e": "pnpm --filter @lucidfield/web test:e2e"
+  }
+}

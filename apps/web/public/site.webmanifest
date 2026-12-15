@@ -1,0 +1,13 @@
+{
+  "name": "LucidField",
+  "short_name": "LucidField",
+  "description": "Neuro-Symbolic 3D Scientific Concept Compiler & Calm Multisensory Studio",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#faf9f9",
+  "theme_color": "#9dd2ff",
+  "icons": [
+    { "src": "/android-chrome-192x192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/android-chrome-512x512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

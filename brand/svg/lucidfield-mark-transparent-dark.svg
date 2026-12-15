@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none" role="img" aria-labelledby="lf-td-title">
+  <title id="lf-td-title">LucidField — Floating Titanium Mark (For Dark Surfaces)</title>
+  <defs>
+    <linearGradient id="td-metal" x1="112" y1="112" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFD"/>
+      <stop offset="32%" stop-color="#E2E7EF"/>
+      <stop offset="68%" stop-color="#BDC6D4"/>
+      <stop offset="100%" stop-color="#959FAF"/>
+    </linearGradient>
+    <linearGradient id="td-core" x1="272" y1="192" x2="320" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B8DF8"/>
+      <stop offset="48%" stop-color="#0F5EE0"/>
+      <stop offset="100%" stop-color="#083B96"/>
+    </linearGradient>
+    <filter id="td-shadow" x="-10%" y="-10%" width="122%" height="124%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="4" stdDeviation="4.5" flood-color="#000000" flood-opacity="0.48"/>
+      <feDropShadow dx="0" dy="1.5" stdDeviation="1.5" flood-color="#000000" flood-opacity="0.36"/>
+    </filter>
+  </defs>
+  <g filter="url(#td-shadow)">
+    <path d="M 112 112 H 148 V 364 H 400 V 400 H 112 Z" fill="url(#td-metal)"/>
+    <path d="M 112.75 399.25 V 112.75 H 147.25" stroke="#FFFFFF" stroke-opacity="0.72" stroke-width="1.5" stroke-linecap="square"/>
+    <path d="M 148 364.75 H 399.25" stroke="#FFFFFF" stroke-opacity="0.46" stroke-width="1.2" stroke-linecap="square"/>
+    <path fill-rule="evenodd" d="M 296 112 A 104 104 0 1 0 296 320 A 104 104 0 1 0 296 112 Z M 296 148 A 68 68 0 1 1 296 284 A 68 68 0 1 1 296 148 Z" fill="url(#td-metal)"/>
+    <path d="M 222.5 289.5 A 103.2 103.2 0 0 1 369.5 142.5" stroke="#FFFFFF" stroke-opacity="0.62" stroke-width="1.5" stroke-linecap="round"/>
+    <circle cx="296" cy="216" r="24" fill="url(#td-core)"/>
+    <path d="M 279.6 232.4 A 23.2 23.2 0 0 1 312.4 199.6" stroke="#9DD2FF" stroke-opacity="0.42" stroke-width="1.2" stroke-linecap="round"/>
+  </g>
+</svg>

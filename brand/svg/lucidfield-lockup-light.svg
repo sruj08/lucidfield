@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 400" width="1440" height="400" fill="none" role="img" aria-labelledby="lf-ll-title lf-ll-desc">
+  <title id="lf-ll-title">LucidField — Flagship Horizontal Lockup (Alabaster Edition)</title>
+  <desc id="lf-ll-desc">LucidField architectural monolith emblem locked top-and-bottom flush with the LucidField wordmark and Neuro-Symbolic 3D Studio descriptor on warm museum alabaster.</desc>
+  <defs>
+    <linearGradient id="ll-bg" x1="0" y1="0" x2="1440" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="52%" stop-color="#FAF9F9"/>
+      <stop offset="100%" stop-color="#F1EFEE"/>
+    </linearGradient>
+
+    <filter id="ll-grain" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" seed="7" stitchTiles="stitch" result="n"/>
+      <feColorMatrix type="saturate" values="0" in="n" result="m"/>
+      <feComponentTransfer in="m" result="s"><feFuncA type="linear" slope="0.02"/></feComponentTransfer>
+      <feComposite in="s" in2="SourceGraphic" operator="in"/>
+    </filter>
+  </defs>
+
+  <rect width="1440" height="400" fill="url(#ll-bg)"/>
+  <rect width="1440" height="400" fill="#000000" filter="url(#ll-grain)"/>
+  <rect x="0.75" y="0.75" width="1438.5" height="398.5" stroke="#1F1F1F" stroke-opacity="0.08" stroke-width="1.5"/>
+
+  <!-- Emblem (150x150, x: 336..486, y: 125..275; tight 36px Gestalt proximity gap -> text x=522) -->
+  <g transform="translate(336 125) scale(0.520833) translate(-112 -112)">
+    <path d="M 112 112 H 148 V 364 H 400 V 400 H 112 Z" fill="#0A0C10"/>
+    <path fill-rule="evenodd" d="M 296 112 A 104 104 0 1 0 296 320 A 104 104 0 1 0 296 112 Z M 296 148 A 68 68 0 1 1 296 284 A 68 68 0 1 1 296 148 Z" fill="#0A0C10"/>
+    <circle cx="296" cy="216" r="24" fill="#0B57D0"/>
+  </g>
+
+  <text
+    x="522"
+    y="212"
+    font-family="'Plus Jakarta Sans', 'Google Sans Flex', 'Avenir Next', sans-serif"
+    font-size="122"
+    letter-spacing="-2.6"
+    font-kerning="normal"
+    text-rendering="geometricPrecision"
+  ><tspan font-weight="700" fill="#0A0C10">Lucid</tspan><tspan dx="2" font-weight="500" fill="#2A2F38">Field</tspan></text>
+
+  <text
+    x="528"
+    y="275"
+    fill="#454B55"
+    font-family="'Plus Jakarta Sans', 'Google Sans Flex', 'Avenir Next', sans-serif"
+    font-size="21.5"
+    font-weight="600"
+    letter-spacing="6.1"
+    font-kerning="normal"
+    text-rendering="geometricPrecision"
+  >NEURO-SYMBOLIC 3D STUDIO</text>
+</svg>

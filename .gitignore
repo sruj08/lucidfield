@@ -1,0 +1,50 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Environment & Secrets (NEVER commit real .env files)
+.env
+.env.*
+!.env.example
+apps/web/.env*
+!apps/web/.env.example
+video/.env*
+!video/.env.example
+
+# Next.js / Build / Cache
+.next/
+out/
+dist/
+build/
+.turbo/
+.vercel/
+*.tsbuildinfo
+coverage/
+__pycache__/
+*.pyc
+
+# Testing & Diagnostics
+playwright-report/
+test-results/
+blob-report/
+
+# Video Pipeline Generated Media / Renders (reproducible via scripts/)
+video/.cache/
+video/out/
+video/public/vo/
+video/public/img/
+video/public/broll/
+video/public/live/
+video/public/music/
+video/public/sfx/
+video/research/samples/
+video/research/frames/
+video/research/screens/
+video/research/logos/
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*

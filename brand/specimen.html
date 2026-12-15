@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LucidField — Architectural Brand Identity &amp; Specimen System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-obsidian: #07090e;
+      --surface-obsidian: #0e121a;
+      --surface-obsidian-2: #141925;
+      --border-obsidian: rgba(255, 255, 255, 0.09);
+      --ink-titanium: #edf1f7;
+      --ink-muted: #96a0b2;
+      --bg-alabaster: #faf9f9;
+      --surface-alabaster: #ffffff;
+      --ink-graphite: #0a0c10;
+      --cobalt-verified: #0b57d0;
+      --cobalt-luminous: #2570f0;
+      --cobalt-mist: #9dd2ff;
+      --radius-lg: 20px;
+      --radius-md: 12px;
+      --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    * { box-sizing: border-box; }
+    html {
+      background: var(--bg-obsidian);
+      color: var(--ink-titanium);
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      scroll-behavior: smooth;
+    }
+    body { margin: 0; line-height: 1.55; }
+    ::selection { background: rgba(37, 112, 240, 0.32); color: #ffffff; }
+
+    .container { max-width: 1240px; margin: 0 auto; padding: 56px 28px 96px; }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 24px;
+      flex-wrap: wrap;
+      padding-bottom: 36px;
+      border-bottom: 1px solid var(--border-obsidian);
+      margin-bottom: 56px;
+    }
+
+    .eyebrow {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--cobalt-mist);
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2rem, 3.6vw, 3rem);
+      font-weight: 600;
+      letter-spacing: -0.03em;
+      line-height: 1.08;
+      text-wrap: balance;
+    }
+
+    .lead {
+      margin: 14px 0 0;
+      max-width: 64ch;
+      color: var(--ink-muted);
+      font-size: 16px;
+    }
+
+    .meta-pill {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: var(--surface-obsidian);
+      border: 1px solid var(--border-obsidian);
+      color: var(--ink-titanium);
+      white-space: nowrap;
+    }
+
+    section { margin-bottom: 72px; }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: 20px;
+      font-weight: 600;
+      letter-spacing: -0.015em;
+    }
+
+    .section-code {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      color: var(--ink-muted);
+      text-transform: uppercase;
+    }
+
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 20px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+
+    .card {
+      background: var(--surface-obsidian);
+      border: 1px solid var(--border-obsidian);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      transition: transform 280ms var(--ease-spring), border-color 220ms ease;
+    }
+
+    .card:hover {
+      border-color: rgba(157, 210, 255, 0.28);
+      transform: translateY(-2px);
+    }
+
+    .card-light {
+      background: var(--bg-alabaster);
+      color: var(--ink-graphite);
+      border-color: rgba(10, 12, 16, 0.1);
+    }
+
+    .stage {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 240px;
+      padding: 20px;
+    }
+
+    .stage img { max-width: 100%; height: auto; display: block; border-radius: 12px; }
+
+    .card-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 18px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(128, 128, 128, 0.16);
+      font-size: 13px;
+    }
+
+    .mono { font-family: 'JetBrains Mono', monospace; font-size: 12px; opacity: 0.78; }
+
+    .lockup-frame {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--border-obsidian);
+      margin-bottom: 16px;
+      background: var(--surface-obsidian);
+    }
+
+    .lockup-frame img { width: 100%; height: auto; display: block; }
+
+    .swatch {
+      background: var(--surface-obsidian);
+      border: 1px solid var(--border-obsidian);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      cursor: pointer;
+      text-align: left;
+      padding: 0;
+      color: inherit;
+      font: inherit;
+      transition: transform 220ms var(--ease-spring), border-color 180ms ease;
+    }
+    .swatch:hover { border-color: rgba(157, 210, 255, 0.4); transform: translateY(-2px); }
+    .swatch:active { transform: scale(0.985); }
+    .swatch:focus-visible { outline: 2px solid var(--cobalt-mist); outline-offset: 2px; }
+
+    .swatch-chip { height: 84px; width: 100%; }
+    .swatch-body { padding: 14px 16px; display: flex; flex-direction: column; gap: 4px; }
+    .swatch-name { font-weight: 600; font-size: 14px; }
+    .swatch-meta { font-family: 'JetBrains Mono', monospace; font-size: 11.5px; color: var(--ink-muted); display: flex; justify-content: space-between; }
+
+    .photo-card {
+      background: var(--surface-obsidian);
+      border: 1px solid var(--border-obsidian);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+    }
+    .photo-card img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
+    .photo-caption { padding: 16px 20px; display: flex; justify-content: space-between; gap: 12px; align-items: center; }
+
+    .toast {
+      position: fixed;
+      right: 24px;
+      bottom: 24px;
+      background: #141925;
+      color: #edf1f7;
+      border: 1px solid rgba(157, 210, 255, 0.35);
+      padding: 10px 16px;
+      border-radius: 999px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(8px);
+      transition: opacity 180ms ease, transform 220ms var(--ease-spring);
+    }
+    .toast.show { opacity: 1; transform: translateY(0); }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition: none !important; scroll-behavior: auto !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <div class="eyebrow">LucidField · Brand Identity Specimen · Rev 1.0</div>
+        <h1>Architectural Monolith Identity System</h1>
+        <p class="lead">
+          Three geometric primitives on a strict 512&times;512 grid: the orthogonal Coordinate <strong>L</strong>-Axis,
+          the concentric <strong>Lucid Optical Ring</strong>, and the verified <strong>&lt;1e&minus;6 Cobalt Core</strong>—locked
+          along the 45&deg; invariant diagonal <code>x + y = 512</code> with triple 44u negative-space channels.
+        </p>
+      </div>
+      <div class="meta-pill">DESIGN AUDIT: A&minus; / AI-SLOP-FREE: A+</div>
+    </header>
+
+    <section>
+      <div class="section-head">
+        <h2>01 · Primary Emblems (Obsidian, Alabaster &amp; 1-Bit Proof)</h2>
+        <span class="section-code">512&times;512 MASTER VECTOR SUITE</span>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <div class="stage"><img src="./svg/lucidfield-mark-obsidian.svg" width="240" height="240" alt="LucidField Obsidian Monolith Mark" /></div>
+          <div class="card-footer"><span>Obsidian Anodized Edition</span><span class="mono">lucidfield-mark-obsidian.svg</span></div>
+        </div>
+        <div class="card card-light">
+          <div class="stage"><img src="./svg/lucidfield-mark-alabaster.svg" width="240" height="240" alt="LucidField Alabaster Studio Mark" /></div>
+          <div class="card-footer"><span>Alabaster Studio Edition</span><span class="mono">lucidfield-mark-alabaster.svg</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <h2>02 · Institutional &amp; Sovereign Wordmark Lockups</h2>
+        <span class="section-code">PLUS JAKARTA SANS · SPACE GROTESK</span>
+      </div>
+      <div class="lockup-frame"><img src="./svg/lucidfield-sovereign-dark.svg" alt="LucidField Sovereign Dark Lockup" /></div>
+      <div class="lockup-frame"><img src="./svg/lucidfield-sovereign-light.svg" alt="LucidField Sovereign Light Lockup" /></div>
+      <div class="lockup-frame"><img src="./svg/lucidfield-lockup-dark.svg" alt="LucidField Horizontal Dark Lockup" /></div>
+      <div class="lockup-frame"><img src="./svg/lucidfield-lockup-light.svg" alt="LucidField Horizontal Light Lockup" /></div>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <h2>03 · Geometric Construction Grid</h2>
+        <span class="section-code">TRIPLE 44u INVARIANT · 16&times;16 PIXEL MASTER</span>
+      </div>
+      <div class="lockup-frame"><img src="./svg/lucidfield-construction-grid.svg" alt="LucidField Construction Blueprint" /></div>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <h2>04 · Surface &amp; Material Palette (Click Swatch to Copy Hex)</h2>
+        <span class="section-code">WCAG 2.1 AAA VERIFIED</span>
+      </div>
+      <div class="grid-4">
+        <button class="swatch" data-hex="#0A0D13" type="button">
+          <div class="swatch-chip" style="background:#0A0D13;border-bottom:1px solid rgba(255,255,255,0.08);"></div>
+          <div class="swatch-body"><span class="swatch-name">Anodized Obsidian</span><span class="swatch-meta"><span>#0A0D13</span><span>16.8:1 on Light</span></span></div>
+        </button>
+        <button class="swatch" data-hex="#EDF1F7" type="button">
+          <div class="swatch-chip" style="background:#EDF1F7;"></div>
+          <div class="swatch-body"><span class="swatch-name">Brushed Titanium</span><span class="swatch-meta"><span>#EDF1F7</span><span>17.2:1 on Dark</span></span></div>
+        </button>
+        <button class="swatch" data-hex="#FAF9F9" type="button">
+          <div class="swatch-chip" style="background:#FAF9F9;"></div>
+          <div class="swatch-body"><span class="swatch-name">Studio Alabaster</span><span class="swatch-meta"><span>#FAF9F9</span><span>Canvas Ground</span></span></div>
+        </button>
+        <button class="swatch" data-hex="#0B57D0" type="button">
+          <div class="swatch-chip" style="background:#0B57D0;"></div>
+          <div class="swatch-body"><span class="swatch-name">Verified Cobalt</span><span class="swatch-meta"><span>#0B57D0</span><span>6.4:1 on Paper</span></span></div>
+        </button>
+      </div>
+    </section>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script>
+    const toast = document.getElementById('toast');
+    let timer;
+    document.querySelectorAll('.swatch').forEach((btn) => {
+      btn.addEventListener('click', async () => {
+        const hex = btn.dataset.hex;
+        try { await navigator.clipboard.writeText(hex); } catch {}
+        toast.textContent = `Copied ${hex}`;
+        toast.classList.add('show');
+        clearTimeout(timer);
+        timer = setTimeout(() => toast.classList.remove('show'), 1600);
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 360" width="1440" height="360" fill="none" role="img" aria-labelledby="lf-sl-title">
+  <title id="lf-sl-title">LucidField — Sovereign Institutional Lockup (Alabaster Edition)</title>
+  <defs>
+    <linearGradient id="sl-bg" x1="0" y1="0" x2="1440" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="52%" stop-color="#FAF9F9"/>
+      <stop offset="100%" stop-color="#F1EFEE"/>
+    </linearGradient>
+    <filter id="sl-grain" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" seed="19" stitchTiles="stitch" result="n"/>
+      <feColorMatrix type="saturate" values="0" in="n" result="m"/>
+      <feComponentTransfer in="m" result="s"><feFuncA type="linear" slope="0.02"/></feComponentTransfer>
+      <feComposite in="s" in2="SourceGraphic" operator="in"/>
+    </filter>
+  </defs>
+
+  <rect width="1440" height="360" fill="url(#sl-bg)"/>
+  <rect width="1440" height="360" fill="#000000" filter="url(#sl-grain)"/>
+  <rect x="0.75" y="0.75" width="1438.5" height="358.5" stroke="#1F1F1F" stroke-opacity="0.08" stroke-width="1.5"/>
+
+  <g transform="translate(324 122) scale(0.402778) translate(-112 -112)">
+    <path d="M 112 112 H 148 V 364 H 400 V 400 H 112 Z" fill="#0A0C10"/>
+    <path fill-rule="evenodd" d="M 296 112 A 104 104 0 1 0 296 320 A 104 104 0 1 0 296 112 Z M 296 148 A 68 68 0 1 1 296 284 A 68 68 0 1 1 296 148 Z" fill="#0A0C10"/>
+    <circle cx="296" cy="216" r="24" fill="#0B57D0"/>
+  </g>
+
+  <text
+    x="484"
+    y="211"
+    fill="#0A0C10"
+    font-family="'Space Grotesk', 'Plus Jakarta Sans', 'Google Sans Flex', sans-serif"
+    font-size="88"
+    font-weight="500"
+    letter-spacing="17"
+    font-kerning="normal"
+    text-rendering="geometricPrecision"
+  >L<tspan dx="-3">U</tspan>C<tspan dx="-2">I</tspan><tspan dx="-2">D</tspan>F<tspan dx="-5">I</tspan><tspan dx="-2">E</tspan>LD</text>
+</svg>

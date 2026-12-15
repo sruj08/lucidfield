@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none" role="img" aria-labelledby="lf-obs-title lf-obs-desc">
+  <title id="lf-obs-title">LucidField — Flagship Obsidian Monolith Emblem</title>
+  <desc id="lf-obs-desc">A minimalist architectural L-axis frame enclosing an equal-stroke optical ring and pure matte cobalt focal core on anodized obsidian.</desc>
+  <defs>
+    <linearGradient id="obsidian-bg" x1="48" y1="24" x2="464" y2="492" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#161B24"/>
+      <stop offset="44%" stop-color="#0B0E14"/>
+      <stop offset="100%" stop-color="#06080C"/>
+    </linearGradient>
+
+    <radialGradient id="studio-sheen" cx="18%" cy="14%" r="68%" fx="16%" fy="12%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.055"/>
+      <stop offset="50%" stop-color="#9DD2FF" stop-opacity="0.012"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="tile-rim" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.24"/>
+      <stop offset="34%" stop-color="#B6C2D4" stop-opacity="0.09"/>
+      <stop offset="72%" stop-color="#273040" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.50"/>
+    </linearGradient>
+
+    <!-- Satin Brushed Platinum-Titanium Monolith -->
+    <linearGradient id="titanium-metal" x1="112" y1="112" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7F9FC"/>
+      <stop offset="38%" stop-color="#E4E9F1"/>
+      <stop offset="76%" stop-color="#C4CDD9"/>
+      <stop offset="100%" stop-color="#A6B0C0"/>
+    </linearGradient>
+
+    <filter id="anodized-grain" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="11" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="monoNoise"/>
+      <feComponentTransfer in="monoNoise" result="softNoise">
+        <feFuncA type="linear" slope="0.04"/>
+      </feComponentTransfer>
+      <feComposite in="softNoise" in2="SourceGraphic" operator="in"/>
+    </filter>
+
+    <!-- Ultra-Tight Cool Ambient Occlusion Shadow (Zero Muddy Spread) -->
+    <filter id="monolith-ao" x="-6%" y="-6%" width="114%" height="116%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="2.5" stdDeviation="2.5" flood-color="#02050B" flood-opacity="0.46"/>
+    </filter>
+
+    <clipPath id="tile-clip">
+      <rect x="8" y="8" width="496" height="496" rx="112"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#tile-clip)">
+    <rect x="8" y="8" width="496" height="496" fill="url(#obsidian-bg)"/>
+    <rect x="8" y="8" width="496" height="496" fill="url(#studio-sheen)"/>
+    <rect x="8" y="8" width="496" height="496" fill="#FFFFFF" filter="url(#anodized-grain)"/>
+    <rect x="24" y="24" width="464" height="464" rx="96" stroke="#FFFFFF" stroke-opacity="0.032" stroke-width="1"/>
+  </g>
+
+  <rect x="8.75" y="8.75" width="494.5" height="494.5" rx="111.25" stroke="url(#tile-rim)" stroke-width="1.5"/>
+
+  <!-- MONOLITH EMBLEM: Exact 36u Vertical / 35u Optically Compensated Horizontal Base, Triple 44u Gaps, Flat Satin Cobalt Core -->
+  <g filter="url(#monolith-ao)">
+    <path d="M 112 112 H 148 V 365 H 400 V 400 H 112 Z" fill="url(#titanium-metal)"/>
+    <path d="M 112.75 399.25 V 112.75 H 147.25" stroke="#FFFFFF" stroke-opacity="0.68" stroke-width="1.4" stroke-linecap="square"/>
+    <path
+      fill-rule="evenodd"
+      d="M 296 112 A 104 104 0 1 0 296 320 A 104 104 0 1 0 296 112 Z M 296 148 A 68 68 0 1 1 296 284 A 68 68 0 1 1 296 148 Z"
+      fill="url(#titanium-metal)"
+    />
+    <path d="M 222.5 289.5 A 103.2 103.2 0 0 1 369.5 142.5" stroke="#FFFFFF" stroke-opacity="0.56" stroke-width="1.4" stroke-linecap="round"/>
+    <!-- Pure Architectural Matte Cobalt Core (Zero Skeuomorphic Bevel) -->
+    <circle cx="296" cy="216" r="24" fill="#2570F0"/>
+  </g>
+</svg>
