@@ -2,7 +2,7 @@
 
 > Turn any undergraduate STEM equation, slide, or university syllabus URL into a **post-hoc verified, touchable 3D studio** in under 1.2 seconds — zero login wall, 60 FPS on Mozilla Firefox & Chrome, stereo WebAudio sonification, and calm non-punitive pacing.
 
-- **Live Production Studio:** [`https://lucidfield.duckdns.org`](https://lucidfield.duckdns.org) · Backup Vercel Edge URL updated automatically on deploy
+- **Live Production Studio:** [`https://lucidfield.vercel.app`](https://lucidfield.vercel.app) · Custom Domain: [`https://lucidfield.duckdns.org`](https://lucidfield.duckdns.org) · Portal: [`https://sruj08.github.io/lucidfield/`](https://sruj08.github.io/lucidfield/)
 - **Contributors:** [@sruj08](https://github.com/sruj08) · [@harshadd-ops](https://github.com/harshadd-ops) · [@mridulbansal4](https://github.com/mridulbansal4)
 
 ## Why LucidField Exists

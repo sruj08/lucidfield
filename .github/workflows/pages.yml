@@ -1,0 +1,96 @@
+name: Deploy GitHub Pages Portal
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Assemble static showcase portal
+        run: |
+          mkdir -p _site/brand
+          cp apps/web/public/og-image.png _site/og-image.png
+          cp apps/web/public/icon.svg _site/icon.svg
+          cp apps/web/public/favicon.ico _site/favicon.ico
+          cp apps/web/public/design-specimen.html _site/design-specimen.html
+          cp apps/web/public/brand/monolith-alabaster.jpg _site/brand/monolith-alabaster.jpg
+          cat << 'EOF' > _site/index.html
+          <!doctype html>
+          <html lang="en">
+            <head>
+              <meta charset="utf-8" />
+              <meta name="viewport" content="width=device-width, initial-scale=1" />
+              <title>LucidField — Neuro-Symbolic 3D Scientific Concept Studio</title>
+              <meta name="description" content="Turn any undergraduate STEM equation, slide, or syllabus URL into a post-hoc verified 3D studio." />
+              <meta property="og:image" content="./og-image.png" />
+              <link rel="icon" href="./favicon.ico" />
+              <style>
+                :root { --bg: #faf9f9; --surface: #ffffff; --ink: #0a0c10; --muted: #444746; --primary: #9dd2ff; --chip: #f2f0f0; --link: #0b57d0; }
+                * { box-sizing: border-box; }
+                body { margin: 0; min-height: 100dvh; background: var(--bg); color: var(--ink); font-family: system-ui, -apple-system, sans-serif; display: flex; align-items: center; justify-content: center; padding: 24px; }
+                .card { max-width: 960px; width: 100%; background: var(--surface); border-radius: 36px; padding: 36px; box-shadow: 0 12px 36px -8px rgba(15,23,42,0.08); display: grid; gap: 24px; }
+                .top { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+                .brand { display: flex; align-items: center; gap: 12px; font-size: 22px; }
+                .badge { background: #e8f5ee; color: #0f766e; font-size: 13px; font-weight: 600; padding: 6px 14px; border-radius: 9999px; }
+                h1 { margin: 0; font-size: clamp(28px, 4vw, 42px); font-weight: 330; letter-spacing: -0.022em; line-height: 1.2; }
+                p { margin: 0; color: var(--muted); font-size: 15.5px; line-height: 1.58; max-width: 68ch; }
+                .actions { display: flex; flex-wrap: wrap; gap: 10px; }
+                .btn { display: inline-flex; align-items: center; height: 42px; padding: 0 22px; border-radius: 9999px; text-decoration: none; font-size: 14.5px; font-weight: 540; }
+                .btn-primary { background: var(--primary); color: #000000; }
+                .btn-secondary { background: var(--chip); color: #000000; }
+                .preview { width: 100%; border-radius: 24px; border: 1px solid #e2e8f0; display: block; }
+              </style>
+            </head>
+            <body>
+              <main class="card">
+                <div class="top">
+                  <div class="brand">
+                    <img src="./icon.svg" alt="LucidField mark" width="36" height="36" />
+                    <span><strong>Lucid</strong>Field</span>
+                  </div>
+                  <span class="badge">VERIFIED EXACT · &lt; 1e-6</span>
+                </div>
+                <h1>Step inside any STEM equation. Touch the 3D math.</h1>
+                <p>Neuro-symbolic 3D concept compiler, post-hoc invariant verifier, stereo WebAudio sonification, and calm 60 FPS WebGL2 studio across Chromium &amp; Mozilla Firefox.</p>
+                <div class="actions">
+                  <a class="btn btn-primary" href="https://lucidfield.duckdns.org">Launch Live 3D Studio (lucidfield.duckdns.org)</a>
+                  <a class="btn btn-secondary" href="https://lucidfield.vercel.app">Vercel Edge Deployment (lucidfield.vercel.app)</a>
+                  <a class="btn btn-secondary" href="./design-specimen.html">Design Token Specimen</a>
+                  <a class="btn btn-secondary" href="https://github.com/sruj08/lucidfield">GitHub Repository</a>
+                </div>
+                <img class="preview" src="./og-image.png" alt="LucidField 3D Optical Instrument Studio Preview" />
+              </main>
+            </body>
+          </html>
+          EOF
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
