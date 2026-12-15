@@ -27,10 +27,12 @@
   <a href="#why-existing-ai-tutors-fail-and-why-lucidfield-wins"><strong>Why LucidField</strong></a> ·
   <a href="#live-proof-input--conceptsceneir--verifier-audit"><strong>Live Math Proof</strong></a> ·
   <a href="#5-composable-webgl2-mathematical-kernels"><strong>5 Live 3D Kernels</strong></a> ·
+  <a href="#physics-numerical--scientific-engine"><strong>Physics Engine</strong></a> ·
   <a href="#multisensory-accessibility--calm-wellbeing"><strong>Accessibility &amp; Calm</strong></a> ·
   <a href="#capability-to-proof-traceability-matrix"><strong>Proof Matrix</strong></a> ·
   <a href="#system-architecture"><strong>Architecture</strong></a> ·
-  <a href="#1-command-local-reproduce-100-offline"><strong>1-Command Run</strong></a>
+  <a href="#1-command-local-reproduce-100-offline"><strong>1-Command Run</strong></a> ·
+  <a href="./CONTRIBUTING.md"><strong>Contributing</strong></a>
 </p>
 
 <br/>
@@ -149,6 +151,22 @@ Every screenshot below is a **live `1440×900` production capture** directly fro
 
 ---
 
+## Launch Film & Interactive Demo
+
+<div align="center">
+  <a href="https://lucidfield.duckdns.org">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./docs/thumbnails/lucidfield-thumb-dark.png" />
+      <source media="(prefers-color-scheme: light)" srcset="./docs/thumbnails/lucidfield-thumb-light.png" />
+      <img src="./docs/thumbnails/lucidfield-thumb-light.png" alt="LucidField — Step inside. Touch the math." width="82%" />
+    </picture>
+  </a>
+  <br/>
+  <sub><strong>2:47 1080p Launch &amp; Live Product Film:</strong> Built in Remotion 4 using real Chromium &amp; Mozilla Firefox WebGL2 captures, Gemini TTS narration, Whisper word-sync, and <code>-14.0 LUFS</code> EBU R128 mastering. See <a href="./video/README.md"><code>video/README.md</code></a> · <a href="./video/captions/lucidfield-launch.srt"><code>.srt</code></a> · <a href="./video/captions/lucidfield-launch.vtt"><code>.vtt</code></a>.</sub>
+</div>
+
+---
+
 ## Post-Hoc Mathematical Verifier & Epistemic Calibration
 
 Most AI tutors hallucinate with 100% confidence. LucidField **audits every compiled scene deterministically before rendering** and exposes the exact numerical residual in the one-click **Verifier Audit** panel (shown below on the **High-Contrast Dark 3D Stage**).
@@ -166,6 +184,22 @@ Instead of trusting raw LLM priors, `packages/lucidfield-core/src/verifier.ts` c
 | **`VERIFIED EXACT`** | Every numerical & symbolic invariant passes within strict tolerance (`< 1e-5` / `< 1e-6` / `< 1e-4`) and prior `>= 0.72` | Calibrated `90%–99%` confidence with inspectable residual breakdown |
 | **`IDEALIZED ANALOGUE`** | Isolated poles, viscous damping, non-orthogonal frequencies, singular matrix (`det = 0`), or low compiler prior (`< 0.72`) | Calibrated `55%–89%` confidence with plain-English modeling disclosures |
 | **`SAFE PRESET REPAIR`** | Schema violation, `NaN` domain collapse, unphysical bond length, or failed eigenpair/chirality invariant | Deterministically auto-repaired to a verified baseline of the same `SceneKind` with full failure disclosure |
+
+---
+
+## Physics, Numerical & Scientific Engine
+
+LucidField runs as a **deterministic numerical and physical simulation pipeline** rather than heuristic LLM graphics generation — see the full mathematical specification in [`PHYSICS_ENGINE.md`](./PHYSICS_ENGINE.md).
+
+| Subsystem | Numerical / Physical Method | Implementation & Verified Guarantee |
+| :--- | :--- | :--- |
+| **Symbolic Calculus & AST** | Zero-`eval` recursive-descent Pratt compiler (`<= 512` chars, depth `<= 32`, `<= 256` nodes, 21 whitelisted pure math functions) with exact sum/product/quotient/chain-rule symbolic differentiation (`∂f/∂x, ∂f/∂y, ∂f/∂z`) | `packages/lucidfield-core/src/astParser.ts` · Gradient residuals `< 1e-5` vs. central finite differences |
+| **Electromagnetism & RK4** | **4th-order Runge–Kutta (`RK4`)** streamline integrator (`dp/dt = F(p)`, `dt = 0.05`, 126 steps, singularity soft-cap `<= 25`) + symbolic divergence (`∇·F`) & curl (`∇×F`) probe | `packages/lucidfield-core/src/kernels/fieldKernel.ts` · Closed-loop radial drift `< 0.1%` |
+| **Spectral Linear Algebra** | Exact `3×3` characteristic cubic (`λ³ − tr(A)λ² + c₁λ − det(A) = 0`) solved via Cardano / *casus irreducibilis* trigonometry + 8-step Newton root polishing (`1e-14`) + nullspace row cross-products | `packages/lucidfield-core/src/mathUtils.ts`, `eigenKernel.ts` · `||Av − λv|| < 1e-6`, lock at `cos >= 0.998` |
+| **Fourier Wave Mechanics** | Multi-harmonic damped superposition `u(x,t) = e^(−γt) Σ Aₙ sin(kₙx − ωₙt + φₙ)` audited against **Parseval spectral energy** `E ≈ ½ Σ Aₙ²` | `packages/lucidfield-core/src/kernels/waveKernel.ts` · Energy residual `< 1e-4` |
+| **Stereochemistry & `SO(3)`** | Mass-weighted **Kabsch `SO(3)`** proper-rotation alignment via 40-sweep **Jacobi symmetric eigensolver** (`1e-12`) across element-preserving permutations (up to 64) | `packages/lucidfield-core/src/kernels/stereoKernel.ts` · Chiral RMSD `> 0.05 Å`, bonds `0.4–3.5 Å` |
+| **Spring Physics & WebGL2 PBR** | **Apple WWDC 2018** critically damped ODE (`ω = 2π/T`, `ζ = 1.0`, `T = 0.35s`, 2 substeps/frame), `PMREM` softbox studio lighting + cached `96×96` micro-normal maps | `apps/web/lib/springs.ts`, `threeEngine.ts`, `studioMaterials.ts` · Zero per-frame heap churn |
+| **Psychoacoustic Sonification** | Click-free `setTargetAtTime` pitch (`220–580 Hz`) & stereo pan (`-0.85..+0.85`) blossoming into a **`1 : 5/4 : 3/2` just-intonation triad** on invariant lock | `apps/web/lib/sonification.ts` · Same-frame visual + audio lock |
 
 ---
 
@@ -324,12 +358,23 @@ lucidfield/
 │   ├── lib/                    # studioStore · sonification · springs · momenClient · serverRateLimit
 │   └── e2e/                    # 15 Playwright specs x 2 browsers (Chromium + Firefox = 30 tests)
 ├── brand/                      # Architectural Brand System (BRAND_SYSTEM.md), SVGs & retina previews
-├── docs/screenshots/           # 9 verified 1440x900 live production screenshots
+├── docs/
+│   ├── screenshots/            # 9 verified 1440x900 live production screenshots
+│   └── thumbnails/             # Light/dark launch film & OpenGraph thumbnails (1920x1080)
+├── video/                      # Remotion 4 1080p launch film, Whisper timings, SRT/VTT captions & research
 ├── ARCHITECTURE.md             # Deep architectural blueprint & dataflow
+├── CONTRIBUTING.md             # Contributor workflow, monorepo invariants & kernel addition guide
+├── PHYSICS_ENGINE.md           # Full numerical solvers, equations, PBR & spring physics reference
 └── SECURITY.md                 # Zero-eval, KaTeX, SSRF, CSP & minor-safe privacy policy
 ```
 
 </details>
+
+---
+
+## Contributing
+
+Contributions are welcome — whether adding a canonical STEM preset, extending a numerical kernel, or improving screen-reader localization. Please read [`CONTRIBUTING.md`](./CONTRIBUTING.md) before opening a pull request; all PRs must pass `pnpm typecheck`, `pnpm test`, `pnpm build`, and `verify-production-hygiene.mjs` with zero client-side secret leaks.
 
 ---
 
@@ -348,5 +393,5 @@ lucidfield/
 
 - **Core Stack:** Next.js 15 · React 19 · TypeScript 5.7 · Tailwind CSS v4 · HeroUI v3 · Heroicons · Vanilla Three.js (WebGL2) · KaTeX · WebAudio API · Zod · Zustand · Vitest · Playwright (`@axe-core/playwright`).
 - **Live Cloud Integrations (All Optional, Graceful `< 35ms` Local Fallback):** **Adaption Labs** (`POST /api/compile` &amp; `POST /api/coach`) · **Anakin** (`POST /api/ingest` university syllabus scraping) · **Momen** (Guest GraphQL Community 3D Labs gallery).
-- **Discovery & Docs:** [`https://lucidfield.duckdns.org`](https://lucidfield.duckdns.org) · [`https://lucidfield.vercel.app`](https://lucidfield.vercel.app) · [`https://sruj08.github.io/lucidfield/`](https://sruj08.github.io/lucidfield/) · [`/llms.txt`](https://lucidfield.duckdns.org/llms.txt) · [`/llms-full.txt`](https://lucidfield.duckdns.org/llms-full.txt) · [`ARCHITECTURE.md`](./ARCHITECTURE.md) · [`SECURITY.md`](./SECURITY.md)
+- **Discovery & Docs:** [`https://lucidfield.duckdns.org`](https://lucidfield.duckdns.org) · [`https://lucidfield.vercel.app`](https://lucidfield.vercel.app) · [`https://sruj08.github.io/lucidfield/`](https://sruj08.github.io/lucidfield/) · [`/llms.txt`](https://lucidfield.duckdns.org/llms.txt) · [`/llms-full.txt`](https://lucidfield.duckdns.org/llms-full.txt) · [`ARCHITECTURE.md`](./ARCHITECTURE.md) · [`PHYSICS_ENGINE.md`](./PHYSICS_ENGINE.md) · [`CONTRIBUTING.md`](./CONTRIBUTING.md) · [`SECURITY.md`](./SECURITY.md) · [`video/README.md`](./video/README.md)
 - **Built for Ryze Hacks 2026** by [@sruj08](https://github.com/sruj08) · [@harshadd-ops](https://github.com/harshadd-ops) · [@mridulbansal4](https://github.com/mridulbansal4)
