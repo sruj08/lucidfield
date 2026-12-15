@@ -31,6 +31,10 @@
   --ink-crimson: #e11d48;
   --ink-violet: #7c3aed;
 
+  /* Font Variables */
+  --font-sans-fallback: "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-atkinson: "Atkinson Hyperlegible", system-ui, sans-serif;
+
   /* HeroUI v3 Semantic Variable Overrides aligned to DESIGN-gemini.md */
   --background: var(--gemini-canvas);
   --foreground: var(--gemini-ink);
