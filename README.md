@@ -53,7 +53,7 @@ Everyone else in AI education tried the obvious shortcut: ask an LLM to write ra
 
 **We didn't build another chatbot wrapper. We built a Neuro-Symbolic 3D Scientific Compiler.**
 
-Instead of letting an LLM touch executable JavaScript, LucidField compiles any equation, lecture slide photo, or live **MIT OCW / OpenStax / LibreTexts** syllabus URL into a strict, `jitless` Zod **`ConceptSceneIR`**, proves every mathematical invariant deterministically post-hoc before a single pixel renders, and executes inside **5 zero-allocation WebGL2 PBR kernels** at 60 FPS across Chromium and Mozilla Firefox.
+Instead of letting an LLM touch executable JavaScript, LucidField compiles any equation, lecture slide photo, or live **MIT OCW / OpenStax / LibreTexts** syllabus URL into a strict, `jitless` Zod **`ConceptSceneIR`**, proves every mathematical invariant deterministically post-hoc before a single pixel renders, and executes inside **5 zero-allocation WebGL2 PBR kernels** at 60 FPS across Chromium and Firefox.
 
 ### Architectural Comparison
 
